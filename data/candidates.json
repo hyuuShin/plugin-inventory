@@ -1,156 +1,5 @@
 [
   {
-    "repositoryId": 1177402105,
-    "fullName": "heygen-com/hyperframes",
-    "url": "https://github.com/heygen-com/hyperframes",
-    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "topics": [
-      "agent-skills",
-      "ai",
-      "ai-agents",
-      "ai-video",
-      "ai-video-editor",
-      "animation",
-      "claude-code",
-      "ffmpeg",
-      "gsap",
-      "html",
-      "html-to-video",
-      "mcp",
-      "motion-graphics",
-      "puppeteer",
-      "remotion-alternative",
-      "rendering",
-      "typescript",
-      "video-editing",
-      "video-editor",
-      "video-generation"
-    ],
-    "stars": 92252,
-    "pushedAt": "2026-11-29T07:34:37Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-23T08:16:34.277Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1226971975,
-    "fullName": "beenuar/AiSOC",
-    "url": "https://github.com/beenuar/AiSOC",
-    "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
-    "topics": [
-      "agentic-ai",
-      "ai-security",
-      "alert-triage",
-      "blue-team",
-      "cybersecurity",
-      "detection-engineering",
-      "incident-response",
-      "langgraph",
-      "llm-agents",
-      "mcp",
-      "mitre-attack",
-      "model-context-protocol",
-      "purple-team",
-      "security-operations",
-      "self-hosted",
-      "siem",
-      "soar",
-      "soc",
-      "threat-detection",
-      "threat-intelligence"
-    ],
-    "stars": 8551,
-    "pushedAt": "2026-11-29T07:28:12Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-02T06:52:44.973Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 805155266,
-    "fullName": "CherryHQ/cherry-studio",
-    "url": "https://github.com/CherryHQ/cherry-studio",
-    "description": "Your AI workspace for models, agents, and productivity.",
-    "topics": [
-      "agent-skills",
-      "agent-workspace",
-      "agentic-workspace",
-      "ai-agents",
-      "ai-models",
-      "ai-productivity",
-      "ai-workspace",
-      "computer-use",
-      "llm",
-      "mcp",
-      "mcp-client",
-      "ollama",
-      "rag"
-    ],
-    "stars": 53957,
-    "pushedAt": "2026-11-29T07:25:49Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 741450201,
-    "fullName": "Marker-Inc-Korea/AutoRAG",
-    "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
-    "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
-    "topics": [
-      "agentic-rag",
-      "ai-agents",
-      "document-parser",
-      "embeddings",
-      "hybrid-search",
-      "knowledge-base",
-      "librarian",
-      "llm",
-      "local-first",
-      "mcp",
-      "mcp-server",
-      "memory",
-      "open-source",
-      "rag",
-      "retrieval-augmented-generation",
-      "second-brain",
-      "semantic-search"
-    ],
-    "stars": 6085,
-    "pushedAt": "2026-11-29T07:34:03Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-16T07:19:43.868Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1198124295,
-    "fullName": "mvschwarz/openrig",
-    "url": "https://github.com/mvschwarz/openrig",
-    "description": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.",
-    "topics": [
-      "agent-harness",
-      "agent-orchestration",
-      "agent-skills",
-      "ai-coding",
-      "claude-code",
-      "cli",
-      "codex-cli",
-      "multi-agent",
-      "multi-agent-systems",
-      "tmux",
-      "typescript"
-    ],
-    "stars": 9012,
-    "pushedAt": "2026-11-29T07:28:20Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
     "repositoryId": 1201476594,
     "fullName": "career-ops-hq/career-ops",
     "url": "https://github.com/career-ops-hq/career-ops",
@@ -177,112 +26,46 @@
       "open-source",
       "resume"
     ],
-    "stars": 85427,
-    "pushedAt": "2026-11-29T07:36:37Z",
+    "stars": 85599,
+    "pushedAt": "2026-11-30T08:17:41Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
-    "repositoryId": 1039587768,
-    "fullName": "osaurus-ai/osaurus",
-    "url": "https://github.com/osaurus-ai/osaurus",
-    "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
-    "topics": [
-      "anthropic",
-      "apple-foundation-models",
-      "apple-intelligence",
-      "apple-neural-engine",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "mlx",
-      "openai",
-      "swift"
-    ],
-    "stars": 8223,
-    "pushedAt": "2026-11-29T07:23:03Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 631285104,
-    "fullName": "gosom/google-maps-scraper",
-    "url": "https://github.com/gosom/google-maps-scraper",
-    "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
-    "topics": [
-      "agent-skills",
-      "claude-skills",
-      "codex-skills",
-      "distributed-scraper",
-      "distributed-scraping",
-      "golang",
-      "google-maps",
-      "google-maps-scraping",
-      "web-scraper",
-      "web-scraping"
-    ],
-    "stars": 8476,
-    "pushedAt": "2026-11-28T11:14:41Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1209966933,
-    "fullName": "morluto/rea",
-    "url": "https://github.com/morluto/rea",
-    "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+    "repositoryId": 1177402105,
+    "fullName": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "topics": [
       "agent-skills",
       "ai",
-      "android",
+      "ai-agents",
+      "ai-video",
+      "ai-video-editor",
+      "animation",
       "claude-code",
-      "cli",
-      "cpp",
-      "dsh-plugin",
+      "ffmpeg",
+      "gsap",
       "html",
-      "java",
-      "javascript",
-      "linux",
+      "html-to-video",
       "mcp",
-      "nodejs",
-      "python",
-      "rea",
-      "react",
-      "rust",
-      "security",
-      "touhou",
-      "typescript"
+      "motion-graphics",
+      "puppeteer",
+      "remotion-alternative",
+      "rendering",
+      "typescript",
+      "video-editing",
+      "video-editor",
+      "video-generation"
     ],
-    "stars": 482508,
-    "pushedAt": "2026-11-29T03:05:33Z",
+    "stars": 92945,
+    "pushedAt": "2026-11-30T08:33:43Z",
     "archived": false,
     "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 955620917,
-    "fullName": "upstash/context7",
-    "url": "https://github.com/upstash/context7",
-    "description": "Context7 Platform -- Up-to-date docs for AI agents",
-    "topics": [
-      "llm",
-      "mcp",
-      "mcp-server",
-      "vibe-coding"
-    ],
-    "stars": 65613,
-    "pushedAt": "2026-11-28T20:11:19Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "discoveredAt": "2026-11-23T08:16:34.277Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 193215554,
@@ -311,285 +94,43 @@
       "workflow",
       "workflow-automation"
     ],
-    "stars": 212413,
-    "pushedAt": "2026-11-29T07:34:30Z",
+    "stars": 212529,
+    "pushedAt": "2026-11-30T08:31:57Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
-    "repositoryId": 951115072,
-    "fullName": "maximhq/bifrost",
-    "url": "https://github.com/maximhq/bifrost",
-    "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
+    "repositoryId": 741450201,
+    "fullName": "Marker-Inc-Korea/AutoRAG",
+    "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+    "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
     "topics": [
-      "agent-gateway",
-      "ai-gateway",
-      "ai-governance",
-      "api-gateway",
-      "claude-code",
-      "coding-agents",
-      "failover",
-      "gateway",
-      "guardrails",
-      "llm-cost",
-      "llm-gateway",
-      "llm-observability",
-      "llm-proxy",
-      "llm-router",
-      "load-balancing",
-      "mcp-gateway",
-      "model-context-protocol",
-      "model-router",
-      "openai-compatible",
-      "semantic-cache"
-    ],
-    "stars": 10100,
-    "pushedAt": "2026-11-29T03:17:24Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1288325627,
-    "fullName": "trailhq/Trail-Code",
-    "url": "https://github.com/trailhq/Trail-Code",
-    "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
-    "topics": [
+      "agentic-rag",
       "ai-agents",
-      "anthropic",
-      "claude-code",
-      "cli",
-      "code-graph",
-      "codex",
-      "context-engineering",
-      "cursor",
-      "developer-tools",
-      "gemini",
-      "knowledge-graph",
+      "document-parser",
+      "embeddings",
+      "hybrid-search",
+      "knowledge-base",
+      "librarian",
       "llm",
+      "local-first",
       "mcp",
       "mcp-server",
+      "memory",
       "open-source",
-      "openai",
-      "tree-sitter"
+      "rag",
+      "retrieval-augmented-generation",
+      "second-brain",
+      "semantic-search"
     ],
-    "stars": 11544,
-    "pushedAt": "2026-11-29T06:04:08Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 896296825,
-    "fullName": "PrefectHQ/fastmcp",
-    "url": "https://github.com/PrefectHQ/fastmcp",
-    "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
-    "topics": [
-      "agents",
-      "fastmcp",
-      "llms",
-      "mcp",
-      "mcp-clients",
-      "mcp-servers",
-      "mcp-tools",
-      "model-context-protocol",
-      "python"
-    ],
-    "stars": 28800,
-    "pushedAt": "2026-11-29T07:16:35Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 932490533,
-    "fullName": "ThinkInAIXYZ/deepchat",
-    "url": "https://github.com/ThinkInAIXYZ/deepchat",
-    "description": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world",
-    "topics": [
-      "agent",
-      "agent-skills",
-      "ai",
-      "ai-assistant",
-      "ai-sdk",
-      "chatgpt",
-      "claude",
-      "cross-platform",
-      "deepseek",
-      "electron",
-      "gemini",
-      "harness-design",
-      "hermes-agent",
-      "llm-client",
-      "mcp",
-      "mcp-client",
-      "openai-client",
-      "openclaw"
-    ],
-    "stars": 6413,
-    "pushedAt": "2026-11-28T11:51:38Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 995029641,
-    "fullName": "ruvnet/ruflo",
-    "url": "https://github.com/ruvnet/ruflo",
-    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-    "topics": [
-      "agent-memory",
-      "agent-orchestration",
-      "agentic-ai",
-      "agentic-workflow",
-      "ai-agents",
-      "autonomous-agents",
-      "claude",
-      "claude-code",
-      "codex",
-      "hnsw",
-      "mcp",
-      "mcp-server",
-      "multi-agent",
-      "multi-agent-systems",
-      "plugins",
-      "rvf",
-      "swarm",
-      "swarm-intelligence",
-      "typescript",
-      "vector-search"
-    ],
-    "stars": 82620,
-    "pushedAt": "2026-11-29T07:31:16Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1140843380,
-    "fullName": "mvanhorn/last30days-skill",
-    "url": "https://github.com/mvanhorn/last30days-skill",
-    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-    "topics": [
-      "agent-skills",
-      "artificial-intelligence",
-      "automation",
-      "bot",
-      "command-line",
-      "data-science",
-      "dsh",
-      "dsh-plugin",
-      "golang",
-      "instagram",
-      "llms",
-      "nlp",
-      "osint",
-      "polymarket",
-      "python3",
-      "reddit",
-      "terminal",
-      "tiktok",
-      "twitter",
-      "youtube"
-    ],
-    "stars": 76998,
-    "pushedAt": "2026-11-29T06:28:26Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-23T08:16:34.277Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 306829688,
-    "fullName": "nocobase/nocobase",
-    "url": "https://github.com/nocobase/nocobase",
-    "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
-    "topics": [
-      "admin-dashboard",
-      "agent-harness",
-      "agent-orchestration",
-      "ai-governance",
-      "ai-tools",
-      "coding-agent",
-      "crm",
-      "deepseek-harness",
-      "dsh",
-      "dsh-plugin",
-      "internal-tools",
-      "low-code",
-      "multi-agent",
-      "no-code",
-      "opencode",
-      "project-management",
-      "vibe-coding",
-      "workflow-automation",
-      "workflow-engine",
-      "workflows"
-    ],
-    "stars": 25044,
-    "pushedAt": "2026-11-29T07:31:20Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-02T06:52:44.973Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1356077516,
-    "fullName": "kajisho5/ffmpeg-skill",
-    "url": "https://github.com/kajisho5/ffmpeg-skill",
-    "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "audio-processing",
-      "captions",
-      "claude-code",
-      "codex",
-      "coding-agent",
-      "cursor",
-      "ffmpeg",
-      "gemini-cli-extension",
-      "loudness-normalization",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "python",
-      "subtitles",
-      "transcoding",
-      "video",
-      "video-editing",
-      "whisper"
-    ],
-    "stars": 12398,
-    "pushedAt": "2026-11-29T07:20:18Z",
+    "stars": 6175,
+    "pushedAt": "2026-11-30T06:59:26Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-16T07:19:43.868Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1100776768,
-    "fullName": "anthropics/claude-plugins-official",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-    "topics": [
-      "claude-code",
-      "mcp",
-      "skills"
-    ],
-    "stars": 48604,
-    "pushedAt": "2026-11-28T07:28:52Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1459971684,
@@ -618,12 +159,235 @@
       "rust",
       "typescript"
     ],
-    "stars": 11256,
-    "pushedAt": "2026-11-29T07:32:53Z",
+    "stars": 11749,
+    "pushedAt": "2026-11-30T08:34:56Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-23T08:16:34.277Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1130564872,
+    "fullName": "koala73/worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+    "topics": [
+      "agent",
+      "ai",
+      "dashboard",
+      "gemini-cli-extension",
+      "geopolitics",
+      "mcp",
+      "mcp-server",
+      "monitoring",
+      "news",
+      "opensource",
+      "osint",
+      "palantir",
+      "situation"
+    ],
+    "stars": 91340,
+    "pushedAt": "2026-11-30T08:35:13Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1073224021,
+    "fullName": "EveryInc/compound-engineering-plugin",
+    "url": "https://github.com/EveryInc/compound-engineering-plugin",
+    "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
+    "topics": [
+      "compound",
+      "engineering"
+    ],
+    "stars": 26275,
+    "pushedAt": "2026-11-30T07:54:07Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 306829688,
+    "fullName": "nocobase/nocobase",
+    "url": "https://github.com/nocobase/nocobase",
+    "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
+    "topics": [
+      "admin-dashboard",
+      "agent-harness",
+      "agent-orchestration",
+      "ai-governance",
+      "ai-tools",
+      "coding-agent",
+      "crm",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "internal-tools",
+      "low-code",
+      "multi-agent",
+      "no-code",
+      "opencode",
+      "project-management",
+      "vibe-coding",
+      "workflow-automation",
+      "workflow-engine",
+      "workflows"
+    ],
+    "stars": 25061,
+    "pushedAt": "2026-11-30T08:34:50Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-02T06:52:44.973Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 995029641,
+    "fullName": "ruvnet/ruflo",
+    "url": "https://github.com/ruvnet/ruflo",
+    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "topics": [
+      "agent-memory",
+      "agent-orchestration",
+      "agentic-ai",
+      "agentic-workflow",
+      "ai-agents",
+      "autonomous-agents",
+      "claude",
+      "claude-code",
+      "codex",
+      "hnsw",
+      "mcp",
+      "mcp-server",
+      "multi-agent",
+      "multi-agent-systems",
+      "plugins",
+      "rvf",
+      "swarm",
+      "swarm-intelligence",
+      "typescript",
+      "vector-search"
+    ],
+    "stars": 82679,
+    "pushedAt": "2026-11-30T07:46:13Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1198124295,
+    "fullName": "mvschwarz/openrig",
+    "url": "https://github.com/mvschwarz/openrig",
+    "description": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.",
+    "topics": [
+      "agent-harness",
+      "agent-orchestration",
+      "agent-skills",
+      "ai-coding",
+      "claude-code",
+      "cli",
+      "codex-cli",
+      "multi-agent",
+      "multi-agent-systems",
+      "tmux",
+      "typescript"
+    ],
+    "stars": 9012,
+    "pushedAt": "2026-11-30T08:29:16Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1226971975,
+    "fullName": "beenuar/AiSOC",
+    "url": "https://github.com/beenuar/AiSOC",
+    "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
+    "topics": [
+      "agentic-ai",
+      "ai-security",
+      "alert-triage",
+      "blue-team",
+      "cybersecurity",
+      "detection-engineering",
+      "incident-response",
+      "langgraph",
+      "llm-agents",
+      "mcp",
+      "mitre-attack",
+      "model-context-protocol",
+      "purple-team",
+      "security-operations",
+      "self-hosted",
+      "siem",
+      "soar",
+      "soc",
+      "threat-detection",
+      "threat-intelligence"
+    ],
+    "stars": 8580,
+    "pushedAt": "2026-11-30T06:24:59Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-02T06:52:44.973Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1168900408,
+    "fullName": "Gentleman-Programming/gentle-ai",
+    "url": "https://github.com/Gentleman-Programming/gentle-ai",
+    "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "code-review",
+      "codex",
+      "coding-agents",
+      "copilot",
+      "cursor",
+      "developer-tools",
+      "golang",
+      "llm",
+      "mcp",
+      "opencode",
+      "persistent-memory",
+      "pi",
+      "spec-driven-development"
+    ],
+    "stars": 9667,
+    "pushedAt": "2026-11-30T05:27:16Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1056618941,
+    "fullName": "homeassistant-ai/ha-mcp",
+    "url": "https://github.com/homeassistant-ai/ha-mcp",
+    "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
+    "topics": [
+      "ai",
+      "claude",
+      "hacs",
+      "home-assistant",
+      "home-automation",
+      "llm",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "stars": 8187,
+    "pushedAt": "2026-11-30T08:01:55Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1170821064,
@@ -652,226 +416,12 @@
       "project-management",
       "workflow-automation"
     ],
-    "stars": 117990,
-    "pushedAt": "2026-11-29T07:27:28Z",
+    "stars": 118296,
+    "pushedAt": "2026-11-30T08:34:45Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1124295269,
-    "fullName": "OpenByteInc/QuantDinger",
-    "url": "https://github.com/OpenByteInc/QuantDinger",
-    "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
-    "topics": [
-      "agentic-ai",
-      "ai-agents",
-      "backtesting",
-      "crypto",
-      "finance",
-      "fintech",
-      "investment",
-      "llm",
-      "market-data",
-      "mcp",
-      "mcp-server",
-      "multi-agent",
-      "portfolio-management",
-      "python",
-      "quant",
-      "quantitative-finance",
-      "risk-management",
-      "self-hosted",
-      "stock-market",
-      "technical-analysis"
-    ],
-    "stars": 14069,
-    "pushedAt": "2026-11-29T06:41:03Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1406706284,
-    "fullName": "alchaincyf/huashu-art-motion",
-    "url": "https://github.com/alchaincyf/huashu-art-motion",
-    "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
-    "topics": [
-      "agent-skills",
-      "animation",
-      "claude-code",
-      "claude-code-skills",
-      "claude-skills",
-      "codex",
-      "explainer-video",
-      "generative-art",
-      "huashu-skills",
-      "motion-graphics",
-      "skills",
-      "video"
-    ],
-    "stars": 7894,
-    "pushedAt": "2026-11-28T07:11:19Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-09T07:14:00.924Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1293238217,
-    "fullName": "JetBrains/thinkrail",
-    "url": "https://github.com/JetBrains/thinkrail",
-    "description": "ThinkRail is the agentic IDE that gets better every time you use it",
-    "topics": [
-      "agent",
-      "agent-skills",
-      "agentic-ai",
-      "agentic-workflow",
-      "ai-coding",
-      "ai-tools",
-      "pi-agent",
-      "pi-agent-extension",
-      "spec-driven",
-      "spec-driven-coding",
-      "spec-driven-development",
-      "vibe-coding",
-      "vibecoding"
-    ],
-    "stars": 8488,
-    "pushedAt": "2026-11-29T06:50:52Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-02T06:52:44.973Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1077819522,
-    "fullName": "pascalorg/editor",
-    "url": "https://github.com/pascalorg/editor",
-    "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
-    "topics": [
-      "3d",
-      "3d-scanning",
-      "aec",
-      "agent-skills",
-      "ai-agents",
-      "bim",
-      "building-design",
-      "cad",
-      "cli",
-      "floor-plan",
-      "ifc",
-      "interior-design",
-      "local-first",
-      "mcp",
-      "mcp-server",
-      "openbim",
-      "point-cloud",
-      "scan-to-bim",
-      "threejs",
-      "webgpu"
-    ],
-    "stars": 25869,
-    "pushedAt": "2026-11-28T06:46:10Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 340339997,
-    "fullName": "0xJacky/nginx-ui",
-    "url": "https://github.com/0xJacky/nginx-ui",
-    "description": "Yet another WebUI for Nginx",
-    "topics": [
-      "code-completion",
-      "copilot",
-      "cron",
-      "docker",
-      "go",
-      "letsencrypt",
-      "linux",
-      "macos",
-      "mcp",
-      "mcp-server",
-      "nginx",
-      "self-hosted",
-      "vue",
-      "webui",
-      "windows"
-    ],
-    "stars": 11924,
-    "pushedAt": "2026-11-29T05:47:56Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 953521037,
-    "fullName": "DayuanJiang/next-ai-draw-io",
-    "url": "https://github.com/DayuanJiang/next-ai-draw-io",
-    "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
-    "topics": [
-      "ai",
-      "architecture-diagram",
-      "claude-code",
-      "deepseek-harness",
-      "diagram-generator",
-      "diagrams",
-      "draw-io",
-      "drawio",
-      "dsh-plugin",
-      "electron",
-      "flowchart",
-      "gemini-cli-extension",
-      "llm",
-      "mcp",
-      "mcp-server",
-      "nextjs"
-    ],
-    "stars": 37231,
-    "pushedAt": "2026-11-29T06:37:50Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 391740664,
-    "fullName": "open-metadata/OpenMetadata",
-    "url": "https://github.com/open-metadata/OpenMetadata",
-    "description": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
-    "topics": [
-      "context",
-      "context-layer",
-      "data-catalog",
-      "data-collaboration",
-      "data-contracts",
-      "data-discovery",
-      "data-governance",
-      "data-lineage",
-      "data-observability",
-      "data-profiling",
-      "data-quality",
-      "datadiscovery",
-      "dataquality",
-      "mcp",
-      "mcp-server",
-      "metadata",
-      "metadata-management",
-      "ontologies",
-      "ontologies-api",
-      "semantics"
-    ],
-    "stars": 15903,
-    "pushedAt": "2026-11-29T03:20:39Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1284653133,
@@ -900,12 +450,329 @@
       "search-engine",
       "vector-search"
     ],
-    "stars": 22663,
-    "pushedAt": "2026-11-29T07:26:57Z",
+    "stars": 22818,
+    "pushedAt": "2026-11-30T08:33:27Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 805155266,
+    "fullName": "CherryHQ/cherry-studio",
+    "url": "https://github.com/CherryHQ/cherry-studio",
+    "description": "Your AI workspace for models, agents, and productivity.",
+    "topics": [
+      "agent-skills",
+      "agent-workspace",
+      "agentic-workspace",
+      "ai-agents",
+      "ai-models",
+      "ai-productivity",
+      "ai-workspace",
+      "computer-use",
+      "llm",
+      "mcp",
+      "mcp-client",
+      "ollama",
+      "rag"
+    ],
+    "stars": 53984,
+    "pushedAt": "2026-11-30T08:31:25Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1039587768,
+    "fullName": "osaurus-ai/osaurus",
+    "url": "https://github.com/osaurus-ai/osaurus",
+    "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
+    "topics": [
+      "anthropic",
+      "apple-foundation-models",
+      "apple-intelligence",
+      "apple-neural-engine",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "mlx",
+      "openai",
+      "swift"
+    ],
+    "stars": 8227,
+    "pushedAt": "2026-11-30T03:46:48Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 573661753,
+    "fullName": "activepieces/activepieces",
+    "url": "https://github.com/activepieces/activepieces",
+    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+    "topics": [
+      "ai-agent",
+      "ai-agent-tools",
+      "ai-agents",
+      "ai-agents-framework",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "mcps",
+      "n8n-alternative",
+      "no-code-automation",
+      "workflow",
+      "workflow-automation",
+      "workflows"
+    ],
+    "stars": 25797,
+    "pushedAt": "2026-11-30T08:32:46Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1356077516,
+    "fullName": "kajisho5/ffmpeg-skill",
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "audio-processing",
+      "captions",
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "cursor",
+      "ffmpeg",
+      "gemini-cli-extension",
+      "loudness-normalization",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "subtitles",
+      "transcoding",
+      "video",
+      "video-editing",
+      "whisper"
+    ],
+    "stars": 12801,
+    "pushedAt": "2026-11-30T06:42:26Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-16T07:19:43.868Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 679343504,
+    "fullName": "topoteretes/cognee",
+    "url": "https://github.com/topoteretes/cognee",
+    "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
+    "topics": [
+      "agent-memory",
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "ai-memory",
+      "cognitive-architecture",
+      "cognitive-memory",
+      "context-engineering",
+      "contributions-welcome",
+      "good-first-issue",
+      "good-first-pr",
+      "graph-database",
+      "graph-rag",
+      "help-wanted",
+      "knowledge",
+      "knowledge-graph",
+      "memory-management",
+      "open-source",
+      "vector-database"
+    ],
+    "stars": 33735,
+    "pushedAt": "2026-11-30T07:36:21Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 896296825,
+    "fullName": "PrefectHQ/fastmcp",
+    "url": "https://github.com/PrefectHQ/fastmcp",
+    "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+    "topics": [
+      "agents",
+      "fastmcp",
+      "llms",
+      "mcp",
+      "mcp-clients",
+      "mcp-servers",
+      "mcp-tools",
+      "model-context-protocol",
+      "python"
+    ],
+    "stars": 28814,
+    "pushedAt": "2026-11-30T08:24:37Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1110782890,
+    "fullName": "YishenTu/claudian",
+    "url": "https://github.com/YishenTu/claudian",
+    "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
+    "topics": [
+      "claude-code",
+      "codex",
+      "deepseek-harness",
+      "grok",
+      "ide",
+      "obsidian",
+      "obsidian-plugin",
+      "opencode",
+      "pi",
+      "productivity"
+    ],
+    "stars": 16130,
+    "pushedAt": "2026-11-29T17:19:30Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1293238217,
+    "fullName": "JetBrains/thinkrail",
+    "url": "https://github.com/JetBrains/thinkrail",
+    "description": "ThinkRail is the agentic IDE that gets better every time you use it",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "agentic-ai",
+      "agentic-workflow",
+      "ai-coding",
+      "ai-tools",
+      "pi-agent",
+      "pi-agent-extension",
+      "spec-driven",
+      "spec-driven-coding",
+      "spec-driven-development",
+      "vibe-coding",
+      "vibecoding"
+    ],
+    "stars": 8502,
+    "pushedAt": "2026-11-29T06:50:52Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-02T06:52:44.973Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1124295269,
+    "fullName": "OpenByteInc/QuantDinger",
+    "url": "https://github.com/OpenByteInc/QuantDinger",
+    "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "backtesting",
+      "crypto",
+      "finance",
+      "fintech",
+      "investment",
+      "llm",
+      "market-data",
+      "mcp",
+      "mcp-server",
+      "multi-agent",
+      "portfolio-management",
+      "python",
+      "quant",
+      "quantitative-finance",
+      "risk-management",
+      "self-hosted",
+      "stock-market",
+      "technical-analysis"
+    ],
+    "stars": 14098,
+    "pushedAt": "2026-11-30T05:49:45Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 953521037,
+    "fullName": "DayuanJiang/next-ai-draw-io",
+    "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+    "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+    "topics": [
+      "ai",
+      "architecture-diagram",
+      "claude-code",
+      "deepseek-harness",
+      "diagram-generator",
+      "diagrams",
+      "draw-io",
+      "drawio",
+      "dsh-plugin",
+      "electron",
+      "flowchart",
+      "gemini-cli-extension",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "nextjs"
+    ],
+    "stars": 37254,
+    "pushedAt": "2026-11-30T02:04:30Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1140843380,
+    "fullName": "mvanhorn/last30days-skill",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+    "topics": [
+      "agent-skills",
+      "artificial-intelligence",
+      "automation",
+      "bot",
+      "command-line",
+      "data-science",
+      "dsh",
+      "dsh-plugin",
+      "golang",
+      "instagram",
+      "llms",
+      "nlp",
+      "osint",
+      "polymarket",
+      "python3",
+      "reddit",
+      "terminal",
+      "tiktok",
+      "twitter",
+      "youtube"
+    ],
+    "stars": 77766,
+    "pushedAt": "2026-11-30T06:40:20Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-23T08:16:34.277Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 969302809,
@@ -933,12 +800,164 @@
       "coding-assistants",
       "llm"
     ],
-    "stars": 59022,
-    "pushedAt": "2026-11-29T06:10:31Z",
+    "stars": 59071,
+    "pushedAt": "2026-11-30T06:16:25Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1288325627,
+    "fullName": "trailhq/Trail-Code",
+    "url": "https://github.com/trailhq/Trail-Code",
+    "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "cli",
+      "code-graph",
+      "codex",
+      "context-engineering",
+      "cursor",
+      "developer-tools",
+      "gemini",
+      "knowledge-graph",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "open-source",
+      "openai",
+      "tree-sitter"
+    ],
+    "stars": 11555,
+    "pushedAt": "2026-11-30T06:06:23Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1305663861,
+    "fullName": "Vincentwei1021/video-shotcraft",
+    "url": "https://github.com/Vincentwei1021/video-shotcraft",
+    "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "motion-design",
+      "motion-graphics",
+      "product-video",
+      "promo-video",
+      "remotion",
+      "video-generation",
+      "video-production"
+    ],
+    "stars": 23658,
+    "pushedAt": "2026-11-29T06:01:37Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1147094660,
+    "fullName": "HKUDS/nanobot",
+    "url": "https://github.com/HKUDS/nanobot",
+    "description": "Your lightweight open-source personal agent.",
+    "topics": [
+      "agent-framework",
+      "ai-agent",
+      "ai-agents",
+      "chatbot",
+      "chatops",
+      "discord-bot",
+      "llm-agents",
+      "llms",
+      "local-llm",
+      "mcp",
+      "model-context-protocol",
+      "multi-agent",
+      "openai-compatible",
+      "openclaw",
+      "personal-ai-assistant",
+      "python",
+      "self-hosted",
+      "telegram-bot-ai-assistant",
+      "webui",
+      "workflow-automation"
+    ],
+    "stars": 50454,
+    "pushedAt": "2026-11-30T05:56:26Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 340339997,
+    "fullName": "0xJacky/nginx-ui",
+    "url": "https://github.com/0xJacky/nginx-ui",
+    "description": "Yet another WebUI for Nginx",
+    "topics": [
+      "code-completion",
+      "copilot",
+      "cron",
+      "docker",
+      "go",
+      "letsencrypt",
+      "linux",
+      "macos",
+      "mcp",
+      "mcp-server",
+      "nginx",
+      "self-hosted",
+      "vue",
+      "webui",
+      "windows"
+    ],
+    "stars": 11931,
+    "pushedAt": "2026-11-30T05:56:37Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1147838400,
+    "fullName": "anbeime/skill",
+    "url": "https://github.com/anbeime/skill",
+    "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "codex",
+      "deepseek",
+      "deepseek-harness",
+      "developer-tools",
+      "dsh-plugin",
+      "finance-skill",
+      "gemini-skills",
+      "hermes-skill",
+      "office-skill",
+      "openclaw-skills",
+      "opencode",
+      "skill",
+      "skill-md",
+      "skills"
+    ],
+    "stars": 10033,
+    "pushedAt": "2026-11-30T02:13:50Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1166102148,
@@ -967,39 +986,36 @@
       "tree-sitter",
       "windsurf"
     ],
-    "stars": 49310,
+    "stars": 49354,
     "pushedAt": "2026-11-29T05:14:35Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
-    "repositoryId": 1130564872,
-    "fullName": "koala73/worldmonitor",
-    "url": "https://github.com/koala73/worldmonitor",
-    "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+    "repositoryId": 1013480284,
+    "fullName": "davila7/claude-code-templates",
+    "url": "https://github.com/davila7/claude-code-templates",
+    "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
     "topics": [
-      "agent",
-      "ai",
-      "dashboard",
-      "gemini-cli-extension",
-      "geopolitics",
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "anthropic-claude",
+      "claude",
+      "claude-code",
+      "claude-code-plugins",
+      "cli",
       "mcp",
-      "mcp-server",
-      "monitoring",
-      "news",
-      "opensource",
-      "osint",
-      "palantir",
-      "situation"
+      "registry"
     ],
-    "stars": 91300,
-    "pushedAt": "2026-11-29T07:32:44Z",
+    "stars": 34397,
+    "pushedAt": "2026-11-30T04:21:10Z",
     "archived": false,
     "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "discoveredAt": "2026-11-09T07:14:00.924Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1212503250,
@@ -1018,68 +1034,33 @@
       "skills",
       "skills-sh"
     ],
-    "stars": 24888,
-    "pushedAt": "2026-11-29T04:25:01Z",
+    "stars": 25011,
+    "pushedAt": "2026-11-30T04:28:09Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
-    "repositoryId": 1056618941,
-    "fullName": "homeassistant-ai/ha-mcp",
-    "url": "https://github.com/homeassistant-ai/ha-mcp",
-    "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
+    "repositoryId": 945551361,
+    "fullName": "getsentry/MobileBuildMCP",
+    "url": "https://github.com/getsentry/MobileBuildMCP",
+    "description": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
     "topics": [
-      "ai",
-      "claude",
-      "hacs",
-      "home-assistant",
-      "home-automation",
-      "llm",
       "mcp",
-      "model-context-protocol"
+      "mcp-server",
+      "model-context-protocol",
+      "model-context-protocol-servers",
+      "tag-non-production",
+      "xcode",
+      "xcodebuild"
     ],
-    "stars": 8168,
-    "pushedAt": "2026-11-29T07:27:29Z",
+    "stars": 6613,
+    "pushedAt": "2026-11-30T03:38:16Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1211139949,
-    "fullName": "tt-a1i/archify",
-    "url": "https://github.com/tt-a1i/archify",
-    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "architecture-diagram",
-      "claude-code",
-      "claude-skills",
-      "code-analysis",
-      "codex",
-      "coding-agents",
-      "deepseek-harness",
-      "developer-tools",
-      "diagrams",
-      "diagrams-as-code",
-      "dsh-plugin",
-      "flowchart",
-      "llm",
-      "mermaid",
-      "opencode",
-      "software-architecture",
-      "system-design",
-      "visualization"
-    ],
-    "stars": 101298,
-    "pushedAt": "2026-11-28T17:02:58Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1164477708,
@@ -1108,12 +1089,146 @@
       "skills",
       "zed-extension"
     ],
-    "stars": 34574,
-    "pushedAt": "2026-11-29T03:27:32Z",
+    "stars": 34610,
+    "pushedAt": "2026-11-30T03:30:31Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1218208502,
+    "fullName": "zenstory-ai/oh-story-claudecode",
+    "url": "https://github.com/zenstory-ai/oh-story-claudecode",
+    "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "ai-novel-writing",
+      "ai-writing",
+      "antigravity",
+      "chinese-novel",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "creative-writing",
+      "fiction-writing",
+      "novel-writing",
+      "openclaw",
+      "opencode",
+      "skill",
+      "web-novel",
+      "webnovel",
+      "writing-assistant",
+      "zenstory"
+    ],
+    "stars": 9017,
+    "pushedAt": "2026-11-29T03:25:37Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 391740664,
+    "fullName": "open-metadata/OpenMetadata",
+    "url": "https://github.com/open-metadata/OpenMetadata",
+    "description": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
+    "topics": [
+      "context",
+      "context-layer",
+      "data-catalog",
+      "data-collaboration",
+      "data-contracts",
+      "data-discovery",
+      "data-governance",
+      "data-lineage",
+      "data-observability",
+      "data-profiling",
+      "data-quality",
+      "datadiscovery",
+      "dataquality",
+      "mcp",
+      "mcp-server",
+      "metadata",
+      "metadata-management",
+      "ontologies",
+      "ontologies-api",
+      "semantics"
+    ],
+    "stars": 15914,
+    "pushedAt": "2026-11-30T08:35:13Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 951115072,
+    "fullName": "maximhq/bifrost",
+    "url": "https://github.com/maximhq/bifrost",
+    "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
+    "topics": [
+      "agent-gateway",
+      "ai-gateway",
+      "ai-governance",
+      "api-gateway",
+      "claude-code",
+      "coding-agents",
+      "failover",
+      "gateway",
+      "guardrails",
+      "llm-cost",
+      "llm-gateway",
+      "llm-observability",
+      "llm-proxy",
+      "llm-router",
+      "load-balancing",
+      "mcp-gateway",
+      "model-context-protocol",
+      "model-router",
+      "openai-compatible",
+      "semantic-cache"
+    ],
+    "stars": 10117,
+    "pushedAt": "2026-11-30T08:15:14Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1375615157,
+    "fullName": "Oldcircle/geo-sleuth",
+    "url": "https://github.com/Oldcircle/geo-sleuth",
+    "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "computer-vision",
+      "cursor",
+      "gemini-cli",
+      "geoguessr",
+      "geoint",
+      "geolocation",
+      "github-copilot",
+      "image-geolocation",
+      "opencode",
+      "openstreetmap",
+      "osint",
+      "photo-geolocation",
+      "reverse-image-search",
+      "satellite-imagery"
+    ],
+    "stars": 7891,
+    "pushedAt": "2026-11-29T03:15:38Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-02T06:52:44.973Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1283907968,
@@ -1140,215 +1255,181 @@
       "self-hosted",
       "typescript"
     ],
-    "stars": 6317,
-    "pushedAt": "2026-11-29T03:15:14Z",
+    "stars": 6322,
+    "pushedAt": "2026-11-30T03:17:43Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
-    "repositoryId": 1013480284,
-    "fullName": "davila7/claude-code-templates",
-    "url": "https://github.com/davila7/claude-code-templates",
-    "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+    "repositoryId": 1054793726,
+    "fullName": "ChromeDevTools/chrome-devtools-mcp",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
     "topics": [
-      "agent-skills",
-      "ai-agents",
-      "anthropic",
-      "anthropic-claude",
-      "claude",
-      "claude-code",
-      "claude-code-plugins",
-      "cli",
+      "browser",
+      "chrome",
+      "chrome-devtools",
+      "debugging",
+      "devtools",
       "mcp",
-      "registry"
+      "mcp-server",
+      "puppeteer"
     ],
-    "stars": 34265,
-    "pushedAt": "2026-11-29T04:48:57Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-09T07:14:00.924Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1073224021,
-    "fullName": "EveryInc/compound-engineering-plugin",
-    "url": "https://github.com/EveryInc/compound-engineering-plugin",
-    "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
-    "topics": [
-      "compound",
-      "engineering"
-    ],
-    "stars": 26262,
-    "pushedAt": "2026-11-29T07:31:26Z",
+    "stars": 59881,
+    "pushedAt": "2026-11-30T07:27:59Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
-    "repositoryId": 1147838400,
-    "fullName": "anbeime/skill",
-    "url": "https://github.com/anbeime/skill",
-    "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
+    "repositoryId": 1209966933,
+    "fullName": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
     "topics": [
-      "agent-skills",
-      "claude-skills",
-      "codex",
-      "deepseek",
-      "deepseek-harness",
-      "developer-tools",
-      "dsh-plugin",
-      "finance-skill",
-      "gemini-skills",
-      "hermes-skill",
-      "office-skill",
-      "openclaw-skills",
-      "opencode",
-      "skill",
-      "skill-md",
-      "skills"
-    ],
-    "stars": 9996,
-    "pushedAt": "2026-11-29T05:26:39Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 679343504,
-    "fullName": "topoteretes/cognee",
-    "url": "https://github.com/topoteretes/cognee",
-    "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
-    "topics": [
-      "agent-memory",
       "agent-skills",
       "ai",
-      "ai-agents",
-      "ai-memory",
-      "cognitive-architecture",
-      "cognitive-memory",
-      "context-engineering",
-      "contributions-welcome",
-      "good-first-issue",
-      "good-first-pr",
-      "graph-database",
-      "graph-rag",
-      "help-wanted",
-      "knowledge",
-      "knowledge-graph",
-      "memory-management",
-      "open-source",
-      "vector-database"
-    ],
-    "stars": 33704,
-    "pushedAt": "2026-11-29T07:19:59Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1321408165,
-    "fullName": "kaomei/stickman-video-director",
-    "url": "https://github.com/kaomei/stickman-video-director",
-    "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-    "topics": [
-      "agent-skills",
-      "ai-animation-generator",
-      "ai-video-production",
-      "animation",
+      "android",
       "claude-code",
-      "claude-skills",
-      "codex-skill",
-      "content-creation",
-      "creator-tools",
-      "explainer-video",
-      "faceless-youtube",
-      "generative-ai",
-      "stick-figure",
-      "stickman",
-      "storytelling",
-      "text-to-video",
-      "tiktok",
-      "video-generation",
-      "youtube-automation",
-      "youtube-shorts"
-    ],
-    "stars": 8952,
-    "pushedAt": "2026-11-28T14:20:00Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-23T08:16:34.277Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1438661890,
-    "fullName": "JuneYaooo/rea-video",
-    "url": "https://github.com/JuneYaooo/rea-video",
-    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-    "topics": [
-      "agent-skills",
-      "ai-video",
-      "aigc-detection",
-      "claude-code",
-      "codex",
-      "ffmpeg",
-      "prompt-engineering",
-      "remotion",
-      "reverse-engineering",
-      "short-video",
-      "shot-detection",
-      "subtitles",
-      "video-analysis",
-      "video-breakdown",
-      "video-editing",
-      "video-generation",
-      "videomd",
-      "vlm"
-    ],
-    "stars": 14294,
-    "pushedAt": "2026-11-28T01:46:42Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-16T07:19:43.868Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1134426800,
-    "fullName": "sickn33/agentic-awesome-skills",
-    "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "topics": [
-      "agent-skills",
-      "agentic-skills",
-      "ai-agent-skills",
-      "ai-agents",
-      "ai-coding",
-      "ai-workflows",
-      "antigravity",
-      "antigravity-skills",
-      "claude-code",
-      "claude-code-skills",
-      "codex-cli",
-      "codex-skills",
-      "cursor",
-      "cursor-skills",
-      "developer-tools",
-      "gemini-cli",
-      "gemini-skills",
-      "kiro",
+      "cli",
+      "cpp",
+      "dsh-plugin",
+      "html",
+      "java",
+      "javascript",
+      "linux",
       "mcp",
-      "skill-library"
+      "nodejs",
+      "python",
+      "rea",
+      "react",
+      "rust",
+      "security",
+      "touhou",
+      "typescript"
     ],
-    "stars": 50523,
-    "pushedAt": "2026-11-28T23:13:54Z",
+    "stars": 483878,
+    "pushedAt": "2026-11-30T08:30:54Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 403559729,
+    "fullName": "YaoApp/yao",
+    "url": "https://github.com/YaoApp/yao",
+    "description": "✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted.",
+    "topics": [
+      "agent-harness",
+      "agent-orchestration",
+      "agent-skills",
+      "agent-workspaces",
+      "ai-agents",
+      "ai-native",
+      "claude-code",
+      "coding-agent",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "jev",
+      "local-first",
+      "no-code",
+      "own-your-data",
+      "typed-decisions"
+    ],
+    "stars": 8362,
+    "pushedAt": "2026-11-30T07:19:35Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1149257427,
+    "fullName": "dotnet/skills",
+    "url": "https://github.com/dotnet/skills",
+    "description": "Repository for skills to assist AI coding agents with .NET and C#",
+    "topics": [
+      "agent-skills"
+    ],
+    "stars": 6415,
+    "pushedAt": "2026-11-29T19:39:48Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1597789,
+    "fullName": "melonjs/melonJS",
+    "url": "https://github.com/melonjs/melonJS",
+    "description": "A modern & fully featured HTML5 game engine (2D & 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering, built-in physics, Tiled map & glTF support and WebAudio.",
+    "topics": [
+      "2d",
+      "3d",
+      "agent-skills",
+      "canvas",
+      "contributions-welcome",
+      "game-development",
+      "game-engine",
+      "game-framework",
+      "gamedev",
+      "gltf",
+      "html5",
+      "html5-game-engine",
+      "javascript",
+      "javascript-game-engine",
+      "physics-engine",
+      "tiled",
+      "typescript",
+      "webaudio",
+      "webgl",
+      "webgpu"
+    ],
+    "stars": 6536,
+    "pushedAt": "2026-11-29T17:39:51Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1186219527,
+    "fullName": "liketrek/TREK",
+    "url": "https://github.com/liketrek/TREK",
+    "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
+    "topics": [
+      "budget-tracker",
+      "collaborative",
+      "docker",
+      "itinerary",
+      "mcp-server",
+      "offline-first",
+      "open-source",
+      "openstreetmap",
+      "packing-list",
+      "pwa",
+      "real-time",
+      "self-hosted",
+      "selfhosted",
+      "travel",
+      "travel-app",
+      "travel-journal",
+      "travel-planner",
+      "tripit",
+      "wanderlog"
+    ],
+    "stars": 16038,
+    "pushedAt": "2026-11-30T00:24:41Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-02T06:52:44.973Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 968197216,
@@ -1364,12 +1445,12 @@
       "mcp-client",
       "mcp-server"
     ],
-    "stars": 109339,
-    "pushedAt": "2026-11-29T01:16:33Z",
+    "stars": 109405,
+    "pushedAt": "2026-11-30T01:14:00Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1223170290,
@@ -1398,39 +1479,12 @@
       "ui-generator",
       "vibe-coding"
     ],
-    "stars": 110089,
-    "pushedAt": "2026-11-29T01:09:31Z",
+    "stars": 110280,
+    "pushedAt": "2026-11-30T03:46:47Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 573661753,
-    "fullName": "activepieces/activepieces",
-    "url": "https://github.com/activepieces/activepieces",
-    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
-    "topics": [
-      "ai-agent",
-      "ai-agent-tools",
-      "ai-agents",
-      "ai-agents-framework",
-      "mcp",
-      "mcp-server",
-      "mcp-tools",
-      "mcps",
-      "n8n-alternative",
-      "no-code-automation",
-      "workflow",
-      "workflow-automation",
-      "workflows"
-    ],
-    "stars": 25779,
-    "pushedAt": "2026-11-29T07:22:13Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1235403234,
@@ -1459,45 +1513,894 @@
       "video-editing",
       "video-generation"
     ],
-    "stars": 17330,
-    "pushedAt": "2026-11-29T00:41:53Z",
+    "stars": 17701,
+    "pushedAt": "2026-11-30T08:28:07Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
-    "repositoryId": 1186219527,
-    "fullName": "liketrek/TREK",
-    "url": "https://github.com/liketrek/TREK",
-    "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
+    "repositoryId": 1134426800,
+    "fullName": "sickn33/agentic-awesome-skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "topics": [
-      "budget-tracker",
-      "collaborative",
-      "docker",
-      "itinerary",
-      "mcp-server",
-      "offline-first",
-      "open-source",
-      "openstreetmap",
-      "packing-list",
-      "pwa",
-      "real-time",
-      "self-hosted",
-      "selfhosted",
-      "travel",
-      "travel-app",
-      "travel-journal",
-      "travel-planner",
-      "tripit",
-      "wanderlog"
+      "agent-skills",
+      "agentic-skills",
+      "ai-agent-skills",
+      "ai-agents",
+      "ai-coding",
+      "ai-workflows",
+      "antigravity",
+      "antigravity-skills",
+      "claude-code",
+      "claude-code-skills",
+      "codex-cli",
+      "codex-skills",
+      "cursor",
+      "cursor-skills",
+      "developer-tools",
+      "gemini-cli",
+      "gemini-skills",
+      "kiro",
+      "mcp",
+      "skill-library"
     ],
-    "stars": 16024,
-    "pushedAt": "2026-11-29T01:29:43Z",
+    "stars": 50577,
+    "pushedAt": "2026-11-29T17:14:10Z",
     "archived": false,
     "fork": false,
-    "discoveredAt": "2026-11-02T06:52:44.973Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 569959091,
+    "fullName": "modelscope/FunASR",
+    "url": "https://github.com/modelscope/FunASR",
+    "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
+    "topics": [
+      "asr",
+      "audio",
+      "chinese",
+      "emotion-recognition",
+      "funasr",
+      "mcp-server",
+      "multilingual-asr",
+      "openai-compatible-api",
+      "paraformer",
+      "punctuation",
+      "pytorch",
+      "real-time-asr",
+      "speaker-diarization",
+      "speech-recognition",
+      "speech-to-text",
+      "streaming-asr",
+      "transcription",
+      "vllm",
+      "voice-activity-detection",
+      "whisper-alternative"
+    ],
+    "stars": 21173,
+    "pushedAt": "2026-11-28T23:08:28Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 862578138,
+    "fullName": "modelcontextprotocol/typescript-sdk",
+    "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+    "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
+    "topics": [
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "typescript"
+    ],
+    "stars": 13843,
+    "pushedAt": "2026-11-28T23:08:23Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 655783613,
+    "fullName": "openstatusHQ/openstatus",
+    "url": "https://github.com/openstatusHQ/openstatus",
+    "description": "Open-source status page, incident response and uptime monitoring",
+    "topics": [
+      "alerting",
+      "incident-management",
+      "mcp",
+      "mcp-server",
+      "monitoring",
+      "monitoring-as-code",
+      "observability",
+      "on-call",
+      "open-source",
+      "sre",
+      "status-page",
+      "statuspage",
+      "synthetic-monitoring",
+      "terraform",
+      "tinybird",
+      "turso",
+      "uptime",
+      "uptime-checker",
+      "uptime-monitor"
+    ],
+    "stars": 9287,
+    "pushedAt": "2026-11-29T20:25:12Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1349328247,
+    "fullName": "AhmadHassan-BTed/Jantt",
+    "url": "https://github.com/AhmadHassan-BTed/Jantt",
+    "description": "Create interactive Gantt charts with AI : no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud rooms, working-calendar CPM, 6 views, React/Vue/Svelte/Python/MCP.",
+    "topics": [
+      "ai-gantt-chart",
+      "ai-tools",
+      "critical-path",
+      "dag",
+      "data-visualization",
+      "gantt",
+      "gantt-chart",
+      "json",
+      "json-schema",
+      "kanban",
+      "mcp-server",
+      "no-code",
+      "ollama",
+      "productivity",
+      "project-management",
+      "react",
+      "roadmap",
+      "student-planner",
+      "timeline",
+      "typescript"
+    ],
+    "stars": 6239,
+    "pushedAt": "2026-11-29T15:57:17Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-23T08:16:34.277Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 872119017,
+    "fullName": "D4Vinci/Scrapling",
+    "url": "https://github.com/D4Vinci/Scrapling",
+    "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+    "topics": [
+      "ai",
+      "ai-scraping",
+      "automation",
+      "crawler",
+      "crawling",
+      "crawling-python",
+      "data",
+      "data-extraction",
+      "mcp",
+      "mcp-server",
+      "playwright",
+      "python",
+      "scraping",
+      "selectors",
+      "stealth",
+      "web-scraper",
+      "web-scraping",
+      "web-scraping-python",
+      "webscraping",
+      "xpath"
+    ],
+    "stars": 107160,
+    "pushedAt": "2026-11-29T21:54:36Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1127110039,
+    "fullName": "OthmanAdi/planning-with-files",
+    "url": "https://github.com/OthmanAdi/planning-with-files",
+    "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
+    "topics": [
+      "agent-skills",
+      "autonomous-agents",
+      "claude",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "coding-agent",
+      "context-engineering",
+      "context-rot",
+      "cursor",
+      "github-copilot",
+      "hermes-plugin",
+      "hermes-skill",
+      "llm-agents",
+      "long-running-agents",
+      "manus",
+      "multi-agent-systems",
+      "planning",
+      "session-recovery"
+    ],
+    "stars": 28301,
+    "pushedAt": "2026-11-28T20:46:20Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1000362065,
+    "fullName": "github/awesome-copilot",
+    "url": "https://github.com/github/awesome-copilot",
+    "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+    "topics": [
+      "agent-skills",
+      "agents",
+      "ai",
+      "awesome",
+      "custom-agents",
+      "github-copilot",
+      "hacktoberfest",
+      "prompt-engineering"
+    ],
+    "stars": 41680,
+    "pushedAt": "2026-11-30T03:40:53Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 955620917,
+    "fullName": "upstash/context7",
+    "url": "https://github.com/upstash/context7",
+    "description": "Context7 Platform -- Up-to-date docs for AI agents",
+    "topics": [
+      "llm",
+      "mcp",
+      "mcp-server",
+      "vibe-coding"
+    ],
+    "stars": 65672,
+    "pushedAt": "2026-11-28T20:11:19Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 525443495,
+    "fullName": "homarr-labs/dashboard-icons",
+    "url": "https://github.com/homarr-labs/dashboard-icons",
+    "description": "3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "dashboard",
+      "dashboard-icons",
+      "dashy",
+      "docker",
+      "heimdall",
+      "homarr",
+      "homepage",
+      "homer",
+      "icons",
+      "logos",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "self-hosted",
+      "selfhosted",
+      "svg-icons"
+    ],
+    "stars": 9191,
+    "pushedAt": "2026-11-28T18:59:34Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 622424201,
+    "fullName": "ikaijua/Awesome-AITools",
+    "url": "https://github.com/ikaijua/Awesome-AITools",
+    "description": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
+    "topics": [
+      "agent-skills",
+      "agents",
+      "ai",
+      "ai-tools",
+      "artificial-intelligence",
+      "awesome",
+      "awesome-list",
+      "awesome-lists",
+      "chatgpt",
+      "claude",
+      "claude-skills",
+      "claudecode",
+      "deepseek",
+      "gemini",
+      "gpt",
+      "gpt-image-2",
+      "llm",
+      "mcp",
+      "seedance",
+      "tools"
+    ],
+    "stars": 6392,
+    "pushedAt": "2026-11-29T09:48:05Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 639835356,
+    "fullName": "assafelovic/gpt-researcher",
+    "url": "https://github.com/assafelovic/gpt-researcher",
+    "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
+    "topics": [
+      "agent",
+      "ai",
+      "automation",
+      "deepresearch",
+      "llms",
+      "mcp",
+      "mcp-server",
+      "python",
+      "research",
+      "search",
+      "webscraping"
+    ],
+    "stars": 30999,
+    "pushedAt": "2026-11-28T18:34:39Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1202937420,
+    "fullName": "MinishLab/semble",
+    "url": "https://github.com/MinishLab/semble",
+    "description": "Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read",
+    "topics": [
+      "agents",
+      "code-search",
+      "embeddings",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "retrieval"
+    ],
+    "stars": 6504,
+    "pushedAt": "2026-11-28T18:30:00Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1346499044,
+    "fullName": "jub0t/Concat",
+    "url": "https://github.com/jub0t/Concat",
+    "description": "The open-source CapCut alternative.",
+    "topics": [
+      "ffmpeg",
+      "free-video-editor",
+      "model-context-protocol",
+      "non-linear-editor",
+      "offline-first",
+      "open-source-video-editor",
+      "self-hosted",
+      "video-editing",
+      "video-editing-automation",
+      "video-editing-software",
+      "video-editing-tools",
+      "video-editor",
+      "voice-cloning",
+      "youtube-automation",
+      "youtube-shorts"
+    ],
+    "stars": 23438,
+    "pushedAt": "2026-11-30T08:28:25Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1211139949,
+    "fullName": "tt-a1i/archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-diagram",
+      "claude-code",
+      "claude-skills",
+      "code-analysis",
+      "codex",
+      "coding-agents",
+      "deepseek-harness",
+      "developer-tools",
+      "diagrams",
+      "diagrams-as-code",
+      "dsh-plugin",
+      "flowchart",
+      "llm",
+      "mermaid",
+      "opencode",
+      "software-architecture",
+      "system-design",
+      "visualization"
+    ],
+    "stars": 101585,
+    "pushedAt": "2026-11-30T05:22:03Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 68968979,
+    "fullName": "nukeop/nuclear",
+    "url": "https://github.com/nukeop/nuclear",
+    "description": "Streaming music player that finds free music for you",
+    "topics": [
+      "desktop-app",
+      "linux",
+      "mac",
+      "mcp",
+      "mcp-server",
+      "music",
+      "music-player",
+      "react",
+      "rust",
+      "spotify",
+      "streaming",
+      "tauri",
+      "typescript",
+      "windows"
+    ],
+    "stars": 19032,
+    "pushedAt": "2026-11-30T01:41:58Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 984341155,
+    "fullName": "lemonade-sdk/lemonade",
+    "url": "https://github.com/lemonade-sdk/lemonade",
+    "description": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk",
+    "topics": [
+      "ai",
+      "amd",
+      "genai",
+      "gpu",
+      "llama",
+      "llm",
+      "llm-inference",
+      "local-server",
+      "mcp",
+      "mcp-server",
+      "mistral",
+      "npu",
+      "onnxruntime",
+      "openai-api",
+      "qwen",
+      "radeon",
+      "rocm",
+      "ryzen",
+      "vulkan"
+    ],
+    "stars": 6300,
+    "pushedAt": "2026-11-30T07:48:36Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1321408165,
+    "fullName": "kaomei/stickman-video-director",
+    "url": "https://github.com/kaomei/stickman-video-director",
+    "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+    "topics": [
+      "agent-skills",
+      "ai-animation-generator",
+      "ai-video-production",
+      "animation",
+      "claude-code",
+      "claude-skills",
+      "codex-skill",
+      "content-creation",
+      "creator-tools",
+      "explainer-video",
+      "faceless-youtube",
+      "generative-ai",
+      "stick-figure",
+      "stickman",
+      "storytelling",
+      "text-to-video",
+      "tiktok",
+      "video-generation",
+      "youtube-automation",
+      "youtube-shorts"
+    ],
+    "stars": 9189,
+    "pushedAt": "2026-11-28T14:20:00Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-23T08:16:34.277Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 944414751,
+    "fullName": "ahujasid/mcp-for-blender",
+    "url": "https://github.com/ahujasid/mcp-for-blender",
+    "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+    "topics": [
+      "3d-modeling",
+      "ai",
+      "blender",
+      "blender-addon",
+      "blender-mcp",
+      "claude",
+      "generative-ai",
+      "llm",
+      "mcp",
+      "model-context-protocol",
+      "python"
+    ],
+    "stars": 36371,
+    "pushedAt": "2026-11-29T10:00:39Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1432859403,
+    "fullName": "qybaihe/bla",
+    "url": "https://github.com/qybaihe/bla",
+    "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+    "topics": [
+      "adversarial-ai",
+      "ai-security",
+      "android-security",
+      "binary-protection",
+      "claude-code",
+      "codex",
+      "cursor",
+      "electron-security",
+      "gguf",
+      "ghidra",
+      "llm-security",
+      "mcp",
+      "mcp-server",
+      "obfuscation",
+      "python-security",
+      "reverse-engineering",
+      "safetensors",
+      "software-protection",
+      "webassembly"
+    ],
+    "stars": 7302,
+    "pushedAt": "2026-11-30T08:19:53Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-16T07:19:43.868Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1187630119,
+    "fullName": "NVIDIA/SkillSpector",
+    "url": "https://github.com/NVIDIA/SkillSpector",
+    "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+    "topics": [
+      "agent-security",
+      "agent-skills",
+      "agentic-ai",
+      "ai-security",
+      "claude-code",
+      "mcp",
+      "prompt-injection",
+      "security-scanner",
+      "security-tools",
+      "security-workflow",
+      "supply-chain-security"
+    ],
+    "stars": 28250,
+    "pushedAt": "2026-11-29T12:22:43Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 932490533,
+    "fullName": "ThinkInAIXYZ/deepchat",
+    "url": "https://github.com/ThinkInAIXYZ/deepchat",
+    "description": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "ai",
+      "ai-assistant",
+      "ai-sdk",
+      "chatgpt",
+      "claude",
+      "cross-platform",
+      "deepseek",
+      "electron",
+      "gemini",
+      "harness-design",
+      "hermes-agent",
+      "llm-client",
+      "mcp",
+      "mcp-client",
+      "openai-client",
+      "openclaw"
+    ],
+    "stars": 6415,
+    "pushedAt": "2026-11-30T05:33:46Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 631285104,
+    "fullName": "gosom/google-maps-scraper",
+    "url": "https://github.com/gosom/google-maps-scraper",
+    "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
+    "topics": [
+      "agent-skills",
+      "claude-skills",
+      "codex-skills",
+      "distributed-scraper",
+      "distributed-scraping",
+      "golang",
+      "google-maps",
+      "google-maps-scraping",
+      "web-scraper",
+      "web-scraping"
+    ],
+    "stars": 8511,
+    "pushedAt": "2026-11-28T11:14:41Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1171833693,
+    "fullName": "Agents365-ai/drawio-skill",
+    "url": "https://github.com/Agents365-ai/drawio-skill",
+    "description": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.",
+    "topics": [
+      "agent-skills",
+      "architecture",
+      "architecture-diagram",
+      "asyncapi",
+      "bpmn",
+      "c4-model",
+      "claude-code",
+      "diagram",
+      "diagrams-as-code",
+      "drawio",
+      "flowchart",
+      "github-actions",
+      "graphql",
+      "image-to-diagram",
+      "kubernetes",
+      "mcp-server",
+      "protobuf",
+      "sysml",
+      "terraform",
+      "uml"
+    ],
+    "stars": 11050,
+    "pushedAt": "2026-11-30T06:52:31Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1232669890,
+    "fullName": "microsoft/SkillOpt",
+    "url": "https://github.com/microsoft/SkillOpt",
+    "description": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
+    "topics": [
+      "agent-skills",
+      "self-evolving-agents"
+    ],
+    "stars": 19429,
+    "pushedAt": "2026-11-28T09:40:50Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 572570113,
+    "fullName": "triggerdotdev/trigger.dev",
+    "url": "https://github.com/triggerdotdev/trigger.dev",
+    "description": "Trigger.dev – build and deploy durable AI agents and workflows",
+    "topics": [
+      "ai",
+      "ai-agent-framework",
+      "ai-agents",
+      "automation",
+      "background-jobs",
+      "mcp",
+      "mcp-server",
+      "nextjs",
+      "orchestration",
+      "scheduler",
+      "serverless",
+      "workflow-automation",
+      "workflows"
+    ],
+    "stars": 16850,
+    "pushedAt": "2026-11-30T08:10:05Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1047320420,
+    "fullName": "bethington/ghidra-mcp",
+    "url": "https://github.com/bethington/ghidra-mcp",
+    "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
+    "topics": [
+      "ai",
+      "binary-analysis",
+      "ghidra",
+      "ghidra-extension",
+      "java",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "reverse-engineering",
+      "static-analysis"
+    ],
+    "stars": 6397,
+    "pushedAt": "2026-11-28T09:07:39Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1100776768,
+    "fullName": "anthropics/claude-plugins-official",
+    "url": "https://github.com/anthropics/claude-plugins-official",
+    "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+    "topics": [
+      "claude-code",
+      "mcp",
+      "skills"
+    ],
+    "stars": 48713,
+    "pushedAt": "2026-11-29T07:38:02Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1406706284,
+    "fullName": "alchaincyf/huashu-art-motion",
+    "url": "https://github.com/alchaincyf/huashu-art-motion",
+    "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
+    "topics": [
+      "agent-skills",
+      "animation",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "explainer-video",
+      "generative-art",
+      "huashu-skills",
+      "motion-graphics",
+      "skills",
+      "video"
+    ],
+    "stars": 7963,
+    "pushedAt": "2026-11-28T07:11:19Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-09T07:14:00.924Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1077819522,
+    "fullName": "pascalorg/editor",
+    "url": "https://github.com/pascalorg/editor",
+    "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+    "topics": [
+      "3d",
+      "3d-scanning",
+      "aec",
+      "agent-skills",
+      "ai-agents",
+      "bim",
+      "building-design",
+      "cad",
+      "cli",
+      "floor-plan",
+      "ifc",
+      "interior-design",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "openbim",
+      "point-cloud",
+      "scan-to-bim",
+      "threejs",
+      "webgpu"
+    ],
+    "stars": 25894,
+    "pushedAt": "2026-11-28T06:46:10Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-10-26T23:01:35.896Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
+  },
+  {
+    "repositoryId": 1438661890,
+    "fullName": "JuneYaooo/rea-video",
+    "url": "https://github.com/JuneYaooo/rea-video",
+    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+    "topics": [
+      "agent-skills",
+      "ai-video",
+      "aigc-detection",
+      "claude-code",
+      "codex",
+      "ffmpeg",
+      "prompt-engineering",
+      "remotion",
+      "reverse-engineering",
+      "short-video",
+      "shot-detection",
+      "subtitles",
+      "video-analysis",
+      "video-breakdown",
+      "video-editing",
+      "video-generation",
+      "videomd",
+      "vlm"
+    ],
+    "stars": 14806,
+    "pushedAt": "2026-11-30T02:22:34Z",
+    "archived": false,
+    "fork": false,
+    "discoveredAt": "2026-11-16T07:19:43.868Z",
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 956472076,
@@ -1531,41 +2434,7 @@
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 872119017,
-    "fullName": "D4Vinci/Scrapling",
-    "url": "https://github.com/D4Vinci/Scrapling",
-    "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-    "topics": [
-      "ai",
-      "ai-scraping",
-      "automation",
-      "crawler",
-      "crawling",
-      "crawling-python",
-      "data",
-      "data-extraction",
-      "mcp",
-      "mcp-server",
-      "playwright",
-      "python",
-      "scraping",
-      "selectors",
-      "stealth",
-      "web-scraper",
-      "web-scraping",
-      "web-scraping-python",
-      "webscraping",
-      "xpath"
-    ],
-    "stars": 106915,
-    "pushedAt": "2026-11-28T20:53:23Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1155787322,
@@ -1594,12 +2463,12 @@
       "yt-dlp",
       "yt-dlp-gui"
     ],
-    "stars": 14767,
-    "pushedAt": "2026-11-27T22:44:00Z",
+    "stars": 14782,
+    "pushedAt": "2026-11-29T17:28:06Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-16T07:19:43.868Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 83050680,
@@ -1624,12 +2493,12 @@
       "model-context-protocol",
       "typescript"
     ],
-    "stars": 21798,
-    "pushedAt": "2026-11-27T22:43:17Z",
+    "stars": 21801,
+    "pushedAt": "2026-11-30T00:30:00Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-23T08:16:34.277Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 19537979,
@@ -1659,45 +2528,11 @@
       "tyk"
     ],
     "stars": 10904,
-    "pushedAt": "2026-11-27T22:38:42Z",
+    "pushedAt": "2026-11-30T07:43:06Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 569959091,
-    "fullName": "modelscope/FunASR",
-    "url": "https://github.com/modelscope/FunASR",
-    "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
-    "topics": [
-      "asr",
-      "audio",
-      "chinese",
-      "emotion-recognition",
-      "funasr",
-      "mcp-server",
-      "multilingual-asr",
-      "openai-compatible-api",
-      "paraformer",
-      "punctuation",
-      "pytorch",
-      "real-time-asr",
-      "speaker-diarization",
-      "speech-recognition",
-      "speech-to-text",
-      "streaming-asr",
-      "transcription",
-      "vllm",
-      "voice-activity-detection",
-      "whisper-alternative"
-    ],
-    "stars": 21159,
-    "pushedAt": "2026-11-28T23:08:28Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 249995750,
@@ -1716,12 +2551,12 @@
       "self-hosted",
       "typescript"
     ],
-    "stars": 46195,
+    "stars": 46222,
     "pushedAt": "2026-11-27T21:35:19Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1134447175,
@@ -1731,79 +2566,12 @@
     "topics": [
       "agent-skills"
     ],
-    "stars": 8485,
+    "stars": 8513,
     "pushedAt": "2026-11-27T20:59:28Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1149257427,
-    "fullName": "dotnet/skills",
-    "url": "https://github.com/dotnet/skills",
-    "description": "Repository for skills to assist AI coding agents with .NET and C#",
-    "topics": [
-      "agent-skills"
-    ],
-    "stars": 6396,
-    "pushedAt": "2026-11-29T02:49:21Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 572570113,
-    "fullName": "triggerdotdev/trigger.dev",
-    "url": "https://github.com/triggerdotdev/trigger.dev",
-    "description": "Trigger.dev – build and deploy durable AI agents and workflows",
-    "topics": [
-      "ai",
-      "ai-agent-framework",
-      "ai-agents",
-      "automation",
-      "background-jobs",
-      "mcp",
-      "mcp-server",
-      "nextjs",
-      "orchestration",
-      "scheduler",
-      "serverless",
-      "workflow-automation",
-      "workflows"
-    ],
-    "stars": 16844,
-    "pushedAt": "2026-11-28T09:39:00Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1047320420,
-    "fullName": "bethington/ghidra-mcp",
-    "url": "https://github.com/bethington/ghidra-mcp",
-    "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
-    "topics": [
-      "ai",
-      "binary-analysis",
-      "ghidra",
-      "ghidra-extension",
-      "java",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "python",
-      "reverse-engineering",
-      "static-analysis"
-    ],
-    "stars": 6390,
-    "pushedAt": "2026-11-28T09:07:39Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1155576139,
@@ -1832,41 +2600,12 @@
       "vscode-extension",
       "workflow-engine"
     ],
-    "stars": 19961,
-    "pushedAt": "2026-11-27T19:57:47Z",
+    "stars": 19951,
+    "pushedAt": "2026-11-30T08:33:11Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-23T08:16:34.277Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1346499044,
-    "fullName": "jub0t/Concat",
-    "url": "https://github.com/jub0t/Concat",
-    "description": "The open-source CapCut alternative.",
-    "topics": [
-      "ffmpeg",
-      "free-video-editor",
-      "model-context-protocol",
-      "non-linear-editor",
-      "offline-first",
-      "open-source-video-editor",
-      "self-hosted",
-      "video-editing",
-      "video-editing-automation",
-      "video-editing-software",
-      "video-editing-tools",
-      "video-editor",
-      "voice-cloning",
-      "youtube-automation",
-      "youtube-shorts"
-    ],
-    "stars": 23006,
-    "pushedAt": "2026-11-28T17:07:56Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 761150311,
@@ -1887,45 +2626,12 @@
       "prompt-engineering",
       "structured-output"
     ],
-    "stars": 7487,
-    "pushedAt": "2026-11-27T19:39:50Z",
+    "stars": 7488,
+    "pushedAt": "2026-11-30T08:05:22Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 655783613,
-    "fullName": "openstatusHQ/openstatus",
-    "url": "https://github.com/openstatusHQ/openstatus",
-    "description": "Open-source status page, incident response and uptime monitoring",
-    "topics": [
-      "alerting",
-      "incident-management",
-      "mcp",
-      "mcp-server",
-      "monitoring",
-      "monitoring-as-code",
-      "observability",
-      "on-call",
-      "open-source",
-      "sre",
-      "status-page",
-      "statuspage",
-      "synthetic-monitoring",
-      "terraform",
-      "tinybird",
-      "turso",
-      "uptime",
-      "uptime-checker",
-      "uptime-monitor"
-    ],
-    "stars": 9287,
-    "pushedAt": "2026-11-28T21:44:38Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 952238700,
@@ -1943,12 +2649,12 @@
       "mcp-tools",
       "modelcontextprotocol"
     ],
-    "stars": 9968,
+    "stars": 9972,
     "pushedAt": "2026-11-27T18:57:41Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 899407931,
@@ -1972,141 +2678,12 @@
       "web-crawler",
       "web-scraping"
     ],
-    "stars": 7947,
-    "pushedAt": "2026-11-27T18:43:32Z",
+    "stars": 7955,
+    "pushedAt": "2026-11-29T23:00:47Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1305663861,
-    "fullName": "Vincentwei1021/video-shotcraft",
-    "url": "https://github.com/Vincentwei1021/video-shotcraft",
-    "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "ai-video",
-      "claude-code",
-      "claude-code-skills",
-      "claude-skills",
-      "codex",
-      "motion-design",
-      "motion-graphics",
-      "product-video",
-      "promo-video",
-      "remotion",
-      "video-generation",
-      "video-production"
-    ],
-    "stars": 23374,
-    "pushedAt": "2026-11-29T06:01:37Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1147094660,
-    "fullName": "HKUDS/nanobot",
-    "url": "https://github.com/HKUDS/nanobot",
-    "description": "Your lightweight open-source personal agent.",
-    "topics": [
-      "agent-framework",
-      "ai-agent",
-      "ai-agents",
-      "chatbot",
-      "chatops",
-      "discord-bot",
-      "llm-agents",
-      "llms",
-      "local-llm",
-      "mcp",
-      "model-context-protocol",
-      "multi-agent",
-      "openai-compatible",
-      "openclaw",
-      "personal-ai-assistant",
-      "python",
-      "self-hosted",
-      "telegram-bot-ai-assistant",
-      "webui",
-      "workflow-automation"
-    ],
-    "stars": 50428,
-    "pushedAt": "2026-11-29T05:58:05Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1218208502,
-    "fullName": "zenstory-ai/oh-story-claudecode",
-    "url": "https://github.com/zenstory-ai/oh-story-claudecode",
-    "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-    "topics": [
-      "agent-skills",
-      "ai-agent",
-      "ai-novel-writing",
-      "ai-writing",
-      "antigravity",
-      "chinese-novel",
-      "claude-code",
-      "claude-code-skills",
-      "claude-skills",
-      "codex",
-      "creative-writing",
-      "fiction-writing",
-      "novel-writing",
-      "openclaw",
-      "opencode",
-      "skill",
-      "web-novel",
-      "webnovel",
-      "writing-assistant",
-      "zenstory"
-    ],
-    "stars": 8995,
-    "pushedAt": "2026-11-29T03:25:37Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 984341155,
-    "fullName": "lemonade-sdk/lemonade",
-    "url": "https://github.com/lemonade-sdk/lemonade",
-    "description": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk",
-    "topics": [
-      "ai",
-      "amd",
-      "genai",
-      "gpu",
-      "llama",
-      "llm",
-      "llm-inference",
-      "local-server",
-      "mcp",
-      "mcp-server",
-      "mistral",
-      "npu",
-      "onnxruntime",
-      "openai-api",
-      "qwen",
-      "radeon",
-      "rocm",
-      "ryzen",
-      "vulkan"
-    ],
-    "stars": 6298,
-    "pushedAt": "2026-11-28T16:22:47Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 953683578,
@@ -2127,46 +2704,12 @@
       "programming",
       "vibe-coding"
     ],
-    "stars": 31794,
+    "stars": 31833,
     "pushedAt": "2026-11-27T15:52:21Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1349328247,
-    "fullName": "AhmadHassan-BTed/Jantt",
-    "url": "https://github.com/AhmadHassan-BTed/Jantt",
-    "description": "Create interactive Gantt charts with AI : no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud rooms, working-calendar CPM, 6 views, React/Vue/Svelte/Python/MCP.",
-    "topics": [
-      "ai-gantt-chart",
-      "ai-tools",
-      "critical-path",
-      "dag",
-      "data-visualization",
-      "gantt",
-      "gantt-chart",
-      "json",
-      "json-schema",
-      "kanban",
-      "mcp-server",
-      "no-code",
-      "ollama",
-      "productivity",
-      "project-management",
-      "react",
-      "roadmap",
-      "student-planner",
-      "timeline",
-      "typescript"
-    ],
-    "stars": 6242,
-    "pushedAt": "2026-11-28T21:03:25Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-23T08:16:34.277Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 997890921,
@@ -2179,68 +2722,12 @@
       "n8n",
       "workflows"
     ],
-    "stars": 23322,
+    "stars": 23331,
     "pushedAt": "2026-11-27T15:02:04Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1054793726,
-    "fullName": "ChromeDevTools/chrome-devtools-mcp",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "description": "Chrome DevTools for coding agents",
-    "topics": [
-      "browser",
-      "chrome",
-      "chrome-devtools",
-      "debugging",
-      "devtools",
-      "mcp",
-      "mcp-server",
-      "puppeteer"
-    ],
-    "stars": 59754,
-    "pushedAt": "2026-11-29T03:06:01Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 622424201,
-    "fullName": "ikaijua/Awesome-AITools",
-    "url": "https://github.com/ikaijua/Awesome-AITools",
-    "description": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
-    "topics": [
-      "agent-skills",
-      "agents",
-      "ai",
-      "ai-tools",
-      "artificial-intelligence",
-      "awesome",
-      "awesome-list",
-      "awesome-lists",
-      "chatgpt",
-      "claude",
-      "claude-skills",
-      "claudecode",
-      "deepseek",
-      "gemini",
-      "gpt",
-      "gpt-image-2",
-      "llm",
-      "mcp",
-      "seedance",
-      "tools"
-    ],
-    "stars": 6391,
-    "pushedAt": "2026-11-28T18:43:02Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 937970237,
@@ -2265,12 +2752,12 @@
       "tool",
       "xiaohongshu"
     ],
-    "stars": 28855,
+    "stars": 28893,
     "pushedAt": "2026-11-27T13:58:30Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-09T07:14:00.924Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 911256711,
@@ -2283,12 +2770,12 @@
       "mcp",
       "mcp-server"
     ],
-    "stars": 18353,
+    "stars": 18500,
     "pushedAt": "2026-11-27T13:42:51Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 942771284,
@@ -2300,36 +2787,12 @@
       "mcp",
       "mcp-server"
     ],
-    "stars": 34829,
-    "pushedAt": "2026-11-27T13:10:50Z",
+    "stars": 34857,
+    "pushedAt": "2026-11-30T06:15:46Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1110782890,
-    "fullName": "YishenTu/claudian",
-    "url": "https://github.com/YishenTu/claudian",
-    "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
-    "topics": [
-      "claude-code",
-      "codex",
-      "deepseek-harness",
-      "grok",
-      "ide",
-      "obsidian",
-      "obsidian-plugin",
-      "opencode",
-      "pi",
-      "productivity"
-    ],
-    "stars": 16118,
-    "pushedAt": "2026-11-29T07:07:56Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1044010907,
@@ -2356,12 +2819,12 @@
       "self-evolving-ai",
       "visual-editor"
     ],
-    "stars": 7546,
-    "pushedAt": "2026-11-27T11:31:51Z",
+    "stars": 7549,
+    "pushedAt": "2026-11-29T09:12:55Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1078319457,
@@ -2388,30 +2851,12 @@
       "python",
       "web-scraping"
     ],
-    "stars": 15386,
+    "stars": 15393,
     "pushedAt": "2026-11-27T11:31:40Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 862578138,
-    "fullName": "modelcontextprotocol/typescript-sdk",
-    "url": "https://github.com/modelcontextprotocol/typescript-sdk",
-    "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
-    "topics": [
-      "mcp",
-      "mcp-client",
-      "mcp-server",
-      "typescript"
-    ],
-    "stars": 13839,
-    "pushedAt": "2026-11-28T23:08:23Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 691347156,
@@ -2434,40 +2879,12 @@
       "qwen3",
       "rag"
     ],
-    "stars": 23227,
-    "pushedAt": "2026-11-27T10:47:25Z",
+    "stars": 23233,
+    "pushedAt": "2026-11-30T08:34:37Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 68968979,
-    "fullName": "nukeop/nuclear",
-    "url": "https://github.com/nukeop/nuclear",
-    "description": "Streaming music player that finds free music for you",
-    "topics": [
-      "desktop-app",
-      "linux",
-      "mac",
-      "mcp",
-      "mcp-server",
-      "music",
-      "music-player",
-      "react",
-      "rust",
-      "spotify",
-      "streaming",
-      "tauri",
-      "typescript",
-      "windows"
-    ],
-    "stars": 19030,
-    "pushedAt": "2026-11-28T16:35:29Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1028492186,
@@ -2485,43 +2902,12 @@
       "desktop-agent",
       "multi-agent-systems"
     ],
-    "stars": 15920,
-    "pushedAt": "2026-11-27T10:13:47Z",
+    "stars": 15936,
+    "pushedAt": "2026-11-29T21:45:05Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1168900408,
-    "fullName": "Gentleman-Programming/gentle-ai",
-    "url": "https://github.com/Gentleman-Programming/gentle-ai",
-    "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "ai-coding",
-      "claude-code",
-      "code-review",
-      "codex",
-      "coding-agents",
-      "copilot",
-      "cursor",
-      "developer-tools",
-      "golang",
-      "llm",
-      "mcp",
-      "opencode",
-      "persistent-memory",
-      "pi",
-      "spec-driven-development"
-    ],
-    "stars": 9647,
-    "pushedAt": "2026-11-29T07:27:40Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 244694886,
@@ -2550,33 +2936,12 @@
       "tsdb",
       "victoriametrics"
     ],
-    "stars": 13527,
-    "pushedAt": "2026-11-27T08:51:06Z",
+    "stars": 13529,
+    "pushedAt": "2026-11-30T06:01:49Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1202937420,
-    "fullName": "MinishLab/semble",
-    "url": "https://github.com/MinishLab/semble",
-    "description": "Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read",
-    "topics": [
-      "agents",
-      "code-search",
-      "embeddings",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "retrieval"
-    ],
-    "stars": 6501,
-    "pushedAt": "2026-11-28T18:30:00Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1177608268,
@@ -2605,12 +2970,12 @@
       "paper-writing",
       "research-automation"
     ],
-    "stars": 20072,
-    "pushedAt": "2026-11-27T08:48:33Z",
+    "stars": 20142,
+    "pushedAt": "2026-11-29T18:04:35Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 77145066,
@@ -2639,12 +3004,12 @@
       "ollama",
       "vllm"
     ],
-    "stars": 16208,
-    "pushedAt": "2026-11-27T08:48:01Z",
+    "stars": 16216,
+    "pushedAt": "2026-11-30T00:04:02Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1110443421,
@@ -2668,12 +3033,12 @@
       "vector-database",
       "vector-db"
     ],
-    "stars": 16303,
+    "stars": 16305,
     "pushedAt": "2026-11-27T05:47:26Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1079084637,
@@ -2702,34 +3067,12 @@
       "openclaw-skills",
       "prompt-engineering"
     ],
-    "stars": 30627,
-    "pushedAt": "2026-11-27T05:11:12Z",
+    "stars": 30669,
+    "pushedAt": "2026-11-30T05:15:01Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1000362065,
-    "fullName": "github/awesome-copilot",
-    "url": "https://github.com/github/awesome-copilot",
-    "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-    "topics": [
-      "agent-skills",
-      "agents",
-      "ai",
-      "awesome",
-      "custom-agents",
-      "github-copilot",
-      "hacktoberfest",
-      "prompt-engineering"
-    ],
-    "stars": 41656,
-    "pushedAt": "2026-11-28T20:42:17Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 727109010,
@@ -2744,12 +3087,12 @@
       "xiaohongshu",
       "youtube"
     ],
-    "stars": 17090,
+    "stars": 17124,
     "pushedAt": "2026-11-27T03:07:43Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1100259232,
@@ -2757,12 +3100,12 @@
     "url": "https://github.com/zhukunpenglinyutong/jetbrains-cc-gui",
     "description": "Jetbrains Claude Code and Codex GUI Plugin",
     "topics": [],
-    "stars": 7828,
-    "pushedAt": "2026-11-27T00:36:29Z",
+    "stars": 7840,
+    "pushedAt": "2026-11-29T13:11:34Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1143952193,
@@ -2773,12 +3116,12 @@
       "agent-skills",
       "skills"
     ],
-    "stars": 6105,
+    "stars": 6108,
     "pushedAt": "2026-11-27T00:36:06Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1326531152,
@@ -2797,12 +3140,12 @@
       "design-rules",
       "ui-design"
     ],
-    "stars": 10368,
-    "pushedAt": "2026-11-26T21:23:39Z",
+    "stars": 10456,
+    "pushedAt": "2026-11-29T20:20:33Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1135212071,
@@ -2831,104 +3174,12 @@
       "seo",
       "skill-md"
     ],
-    "stars": 63219,
+    "stars": 63503,
     "pushedAt": "2026-11-26T17:57:51Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 525443495,
-    "fullName": "homarr-labs/dashboard-icons",
-    "url": "https://github.com/homarr-labs/dashboard-icons",
-    "description": "3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "dashboard",
-      "dashboard-icons",
-      "dashy",
-      "docker",
-      "heimdall",
-      "homarr",
-      "homepage",
-      "homer",
-      "icons",
-      "logos",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "self-hosted",
-      "selfhosted",
-      "svg-icons"
-    ],
-    "stars": 9182,
-    "pushedAt": "2026-11-28T18:59:34Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 944414751,
-    "fullName": "ahujasid/mcp-for-blender",
-    "url": "https://github.com/ahujasid/mcp-for-blender",
-    "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-    "topics": [
-      "3d-modeling",
-      "ai",
-      "blender",
-      "blender-addon",
-      "blender-mcp",
-      "claude",
-      "generative-ai",
-      "llm",
-      "mcp",
-      "model-context-protocol",
-      "python"
-    ],
-    "stars": 36189,
-    "pushedAt": "2026-11-28T14:08:17Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1597789,
-    "fullName": "melonjs/melonJS",
-    "url": "https://github.com/melonjs/melonJS",
-    "description": "A modern & fully featured HTML5 game engine (2D & 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering, built-in physics, Tiled map & glTF support and WebAudio.",
-    "topics": [
-      "2d",
-      "3d",
-      "agent-skills",
-      "canvas",
-      "contributions-welcome",
-      "game-development",
-      "game-engine",
-      "game-framework",
-      "gamedev",
-      "gltf",
-      "html5",
-      "html5-game-engine",
-      "javascript",
-      "javascript-game-engine",
-      "physics-engine",
-      "tiled",
-      "typescript",
-      "webaudio",
-      "webgl",
-      "webgpu"
-    ],
-    "stars": 6534,
-    "pushedAt": "2026-11-29T02:49:14Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 974186260,
@@ -2957,43 +3208,12 @@
       "web-search",
       "wechat"
     ],
-    "stars": 63947,
-    "pushedAt": "2026-11-26T12:51:50Z",
+    "stars": 63969,
+    "pushedAt": "2026-11-29T13:23:53Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 403559729,
-    "fullName": "YaoApp/yao",
-    "url": "https://github.com/YaoApp/yao",
-    "description": "✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted.",
-    "topics": [
-      "agent-harness",
-      "agent-orchestration",
-      "agent-skills",
-      "agent-workspaces",
-      "ai-agents",
-      "ai-native",
-      "claude-code",
-      "coding-agent",
-      "deepseek",
-      "deepseek-harness",
-      "dsh",
-      "dsh-plugin",
-      "jev",
-      "local-first",
-      "no-code",
-      "own-your-data",
-      "typed-decisions"
-    ],
-    "stars": 8357,
-    "pushedAt": "2026-11-29T02:53:45Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1389011744,
@@ -3022,12 +3242,12 @@
       "video-production",
       "webgl"
     ],
-    "stars": 22548,
+    "stars": 22978,
     "pushedAt": "2026-11-26T09:48:06Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1210155353,
@@ -3049,41 +3269,7 @@
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1171833693,
-    "fullName": "Agents365-ai/drawio-skill",
-    "url": "https://github.com/Agents365-ai/drawio-skill",
-    "description": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.",
-    "topics": [
-      "agent-skills",
-      "architecture",
-      "architecture-diagram",
-      "asyncapi",
-      "bpmn",
-      "c4-model",
-      "claude-code",
-      "diagram",
-      "diagrams-as-code",
-      "drawio",
-      "flowchart",
-      "github-actions",
-      "graphql",
-      "image-to-diagram",
-      "kubernetes",
-      "mcp-server",
-      "protobuf",
-      "sysml",
-      "terraform",
-      "uml"
-    ],
-    "stars": 10984,
-    "pushedAt": "2026-11-28T11:03:01Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 305646330,
@@ -3107,12 +3293,12 @@
       "whatsapp-web",
       "whatsapp-web-api"
     ],
-    "stars": 7951,
+    "stars": 7958,
     "pushedAt": "2026-11-26T03:05:02Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1241960226,
@@ -3127,70 +3313,12 @@
       "harness",
       "repository-level-context"
     ],
-    "stars": 57118,
-    "pushedAt": "2026-11-26T02:19:51Z",
+    "stars": 57343,
+    "pushedAt": "2026-11-30T07:51:58Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1432859403,
-    "fullName": "qybaihe/bla",
-    "url": "https://github.com/qybaihe/bla",
-    "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-    "topics": [
-      "adversarial-ai",
-      "ai-security",
-      "android-security",
-      "binary-protection",
-      "claude-code",
-      "codex",
-      "cursor",
-      "electron-security",
-      "gguf",
-      "ghidra",
-      "llm-security",
-      "mcp",
-      "mcp-server",
-      "obfuscation",
-      "python-security",
-      "reverse-engineering",
-      "safetensors",
-      "software-protection",
-      "webassembly"
-    ],
-    "stars": 7194,
-    "pushedAt": "2026-11-28T13:55:41Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-16T07:19:43.868Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1187630119,
-    "fullName": "NVIDIA/SkillSpector",
-    "url": "https://github.com/NVIDIA/SkillSpector",
-    "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-    "topics": [
-      "agent-security",
-      "agent-skills",
-      "agentic-ai",
-      "ai-security",
-      "claude-code",
-      "mcp",
-      "prompt-injection",
-      "security-scanner",
-      "security-tools",
-      "security-workflow",
-      "supply-chain-security"
-    ],
-    "stars": 28106,
-    "pushedAt": "2026-11-28T13:38:43Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1031215137,
@@ -3202,12 +3330,12 @@
       "mcp-server",
       "xiaohongshu-mcp"
     ],
-    "stars": 17374,
-    "pushedAt": "2026-11-25T17:52:37Z",
+    "stars": 17389,
+    "pushedAt": "2026-11-30T04:39:11Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1368596582,
@@ -3232,12 +3360,12 @@
       "prompt-engineering",
       "spec-driven-development"
     ],
-    "stars": 23759,
-    "pushedAt": "2026-11-25T16:52:54Z",
+    "stars": 24095,
+    "pushedAt": "2026-11-30T00:41:41Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-02T06:52:44.973Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 726082384,
@@ -3266,44 +3394,12 @@
       "typesafe",
       "typescript"
     ],
-    "stars": 16502,
+    "stars": 16512,
     "pushedAt": "2026-11-25T16:33:36Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1375615157,
-    "fullName": "Oldcircle/geo-sleuth",
-    "url": "https://github.com/Oldcircle/geo-sleuth",
-    "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "computer-vision",
-      "cursor",
-      "gemini-cli",
-      "geoguessr",
-      "geoint",
-      "geolocation",
-      "github-copilot",
-      "image-geolocation",
-      "opencode",
-      "openstreetmap",
-      "osint",
-      "photo-geolocation",
-      "reverse-image-search",
-      "satellite-imagery"
-    ],
-    "stars": 7808,
-    "pushedAt": "2026-11-29T03:15:38Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-11-02T06:52:44.973Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 679219059,
@@ -3332,12 +3428,12 @@
       "windows",
       "xiaohongshu"
     ],
-    "stars": 13454,
+    "stars": 13465,
     "pushedAt": "2026-11-25T11:57:05Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 926087200,
@@ -3353,46 +3449,12 @@
       "xiaozhi-esp32",
       "xiaozhi-server"
     ],
-    "stars": 11449,
-    "pushedAt": "2026-11-25T09:45:27Z",
+    "stars": 11462,
+    "pushedAt": "2026-11-30T07:25:20Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1127110039,
-    "fullName": "OthmanAdi/planning-with-files",
-    "url": "https://github.com/OthmanAdi/planning-with-files",
-    "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
-    "topics": [
-      "agent-skills",
-      "autonomous-agents",
-      "claude",
-      "claude-code",
-      "claude-code-skills",
-      "claude-skills",
-      "codex",
-      "coding-agent",
-      "context-engineering",
-      "context-rot",
-      "cursor",
-      "github-copilot",
-      "hermes-plugin",
-      "hermes-skill",
-      "llm-agents",
-      "long-running-agents",
-      "manus",
-      "multi-agent-systems",
-      "planning",
-      "session-recovery"
-    ],
-    "stars": 28276,
-    "pushedAt": "2026-11-28T20:46:20Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1229284184,
@@ -3420,12 +3482,12 @@
       "trilingual",
       "tutorial"
     ],
-    "stars": 8963,
+    "stars": 8969,
     "pushedAt": "2026-11-25T05:40:14Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 904490600,
@@ -3446,12 +3508,12 @@
       "video-transcription",
       "video-translation"
     ],
-    "stars": 14582,
-    "pushedAt": "2026-11-25T02:31:20Z",
+    "stars": 14604,
+    "pushedAt": "2026-11-30T01:11:27Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1216173720,
@@ -3468,12 +3530,12 @@
       "pptx",
       "typesetting"
     ],
-    "stars": 12661,
+    "stars": 12670,
     "pushedAt": "2026-11-25T01:05:20Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1171026502,
@@ -3498,12 +3560,12 @@
       "oauth2",
       "rust"
     ],
-    "stars": 32562,
+    "stars": 32575,
     "pushedAt": "2026-11-24T22:05:55Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1226123343,
@@ -3525,12 +3587,12 @@
       "self-study",
       "study-tools"
     ],
-    "stars": 39243,
-    "pushedAt": "2026-11-24T20:18:01Z",
+    "stars": 39334,
+    "pushedAt": "2026-11-29T21:22:30Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 953089294,
@@ -3550,12 +3612,12 @@
       "zotero",
       "zotero-plugin"
     ],
-    "stars": 6112,
+    "stars": 6125,
     "pushedAt": "2026-11-24T17:28:03Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1124920990,
@@ -3580,12 +3642,12 @@
       "skill-md",
       "vscode"
     ],
-    "stars": 6443,
-    "pushedAt": "2026-11-24T15:33:44Z",
+    "stars": 6445,
+    "pushedAt": "2026-11-30T01:17:59Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 837911756,
@@ -3614,12 +3676,12 @@
       "resume",
       "terminal-app"
     ],
-    "stars": 32670,
+    "stars": 32685,
     "pushedAt": "2026-11-24T15:30:02Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1025856648,
@@ -3648,12 +3710,12 @@
       "pi-coding-agent",
       "subagents"
     ],
-    "stars": 43033,
-    "pushedAt": "2026-11-24T14:32:25Z",
+    "stars": 43080,
+    "pushedAt": "2026-11-30T01:08:36Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 956657893,
@@ -3680,12 +3742,12 @@
       "simulator",
       "skills"
     ],
-    "stars": 10969,
+    "stars": 10992,
     "pushedAt": "2026-11-24T14:32:05Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-02T06:52:44.973Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1271239690,
@@ -3714,12 +3776,12 @@
       "web3",
       "x402"
     ],
-    "stars": 7219,
+    "stars": 7225,
     "pushedAt": "2026-11-24T13:40:11Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1210670063,
@@ -3748,12 +3810,12 @@
       "skill-md",
       "social-media-automation"
     ],
-    "stars": 6279,
+    "stars": 6297,
     "pushedAt": "2026-11-24T11:05:37Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1158722119,
@@ -3768,37 +3830,12 @@
       "cursor",
       "skills"
     ],
-    "stars": 121088,
+    "stars": 121458,
     "pushedAt": "2026-11-24T07:11:17Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 639835356,
-    "fullName": "assafelovic/gpt-researcher",
-    "url": "https://github.com/assafelovic/gpt-researcher",
-    "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
-    "topics": [
-      "agent",
-      "ai",
-      "automation",
-      "deepresearch",
-      "llms",
-      "mcp",
-      "mcp-server",
-      "python",
-      "research",
-      "search",
-      "webscraping"
-    ],
-    "stars": 30977,
-    "pushedAt": "2026-11-28T18:34:39Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1220000506,
@@ -3819,12 +3856,12 @@
       "translationese",
       "writing"
     ],
-    "stars": 6836,
+    "stars": 6848,
     "pushedAt": "2026-11-23T14:47:55Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1126473386,
@@ -3840,28 +3877,12 @@
       "statusline",
       "typescript"
     ],
-    "stars": 29329,
-    "pushedAt": "2026-11-23T11:23:53Z",
+    "stars": 29331,
+    "pushedAt": "2026-11-30T00:46:56Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 1232669890,
-    "fullName": "microsoft/SkillOpt",
-    "url": "https://github.com/microsoft/SkillOpt",
-    "description": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
-    "topics": [
-      "agent-skills",
-      "self-evolving-agents"
-    ],
-    "stars": 19364,
-    "pushedAt": "2026-11-28T09:40:50Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1079456184,
@@ -3887,12 +3908,12 @@
       "scientific-computing",
       "scientific-visualization"
     ],
-    "stars": 58868,
+    "stars": 58996,
     "pushedAt": "2026-11-23T09:18:27Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1215145625,
@@ -3921,12 +3942,12 @@
       "slides",
       "ui-design"
     ],
-    "stars": 31210,
+    "stars": 31281,
     "pushedAt": "2026-11-23T06:13:20Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 512334495,
@@ -3954,12 +3975,12 @@
       "uiautomator2",
       "xposed"
     ],
-    "stars": 8777,
+    "stars": 8778,
     "pushedAt": "2026-11-22T03:19:34Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1266797999,
@@ -3978,12 +3999,12 @@
       "prompt-engineering",
       "yagni"
     ],
-    "stars": 200979,
+    "stars": 201737,
     "pushedAt": "2026-11-22T02:31:58Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1151667698,
@@ -4007,12 +4028,12 @@
       "skills",
       "threejs"
     ],
-    "stars": 7446,
+    "stars": 7456,
     "pushedAt": "2026-11-21T19:59:32Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-23T08:16:34.277Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1201730379,
@@ -4041,12 +4062,12 @@
       "prompt-engineering",
       "skills"
     ],
-    "stars": 39269,
+    "stars": 39363,
     "pushedAt": "2026-11-21T09:57:56Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-09T07:14:00.924Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1188521544,
@@ -4075,12 +4096,12 @@
       "typescript",
       "workspace"
     ],
-    "stars": 11329,
+    "stars": 11326,
     "pushedAt": "2026-11-21T09:09:49Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1032419366,
@@ -4107,12 +4128,12 @@
       "prompt-engineering",
       "prompt-optimization"
     ],
-    "stars": 7635,
+    "stars": 7641,
     "pushedAt": "2026-11-21T03:09:15Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-09T07:14:00.924Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 960665821,
@@ -4135,12 +4156,12 @@
       "rust",
       "typescript"
     ],
-    "stars": 17759,
+    "stars": 17770,
     "pushedAt": "2026-11-21T00:09:34Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 425387994,
@@ -4169,12 +4190,12 @@
       "video-downloader",
       "web-scraping"
     ],
-    "stars": 21611,
+    "stars": 21634,
     "pushedAt": "2026-11-20T22:06:48Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1332080070,
@@ -4187,12 +4208,12 @@
       "oxlint",
       "typescript"
     ],
-    "stars": 6521,
+    "stars": 6539,
     "pushedAt": "2026-11-20T13:21:58Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1133207146,
@@ -4205,12 +4226,12 @@
       "codex-skills",
       "openclaw-skills"
     ],
-    "stars": 28022,
+    "stars": 28070,
     "pushedAt": "2026-11-20T05:47:41Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1136666433,
@@ -4232,33 +4253,12 @@
       "prompt-engineering",
       "writing-tools"
     ],
-    "stars": 74760,
+    "stars": 75145,
     "pushedAt": "2026-11-19T18:53:14Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
-  },
-  {
-    "repositoryId": 945551361,
-    "fullName": "getsentry/MobileBuildMCP",
-    "url": "https://github.com/getsentry/MobileBuildMCP",
-    "description": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
-    "topics": [
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "model-context-protocol-servers",
-      "tag-non-production",
-      "xcode",
-      "xcodebuild"
-    ],
-    "stars": 6610,
-    "pushedAt": "2026-11-29T03:34:08Z",
-    "archived": false,
-    "fork": false,
-    "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1141704318,
@@ -4279,12 +4279,12 @@
       "openclaw",
       "openclaw-skills"
     ],
-    "stars": 54040,
-    "pushedAt": "2026-11-18T14:56:54Z",
+    "stars": 54053,
+    "pushedAt": "2026-11-29T11:41:24Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1179363570,
@@ -4303,12 +4303,12 @@
       "skills",
       "superpowers"
     ],
-    "stars": 7666,
+    "stars": 7668,
     "pushedAt": "2026-11-18T14:11:54Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1202599845,
@@ -4326,12 +4326,12 @@
       "skills",
       "vibe-coding"
     ],
-    "stars": 22664,
+    "stars": 22698,
     "pushedAt": "2026-11-18T12:51:25Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1209268581,
@@ -4354,12 +4354,12 @@
       "self-improving",
       "skills"
     ],
-    "stars": 7096,
+    "stars": 7108,
     "pushedAt": "2026-11-18T06:11:01Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-09T07:14:00.924Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1132431999,
@@ -4382,12 +4382,12 @@
       "self-hosted",
       "self-improving"
     ],
-    "stars": 11191,
-    "pushedAt": "2026-11-17T17:53:37Z",
+    "stars": 11194,
+    "pushedAt": "2026-11-29T22:54:31Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 950564038,
@@ -4412,12 +4412,12 @@
       "unity3d",
       "videogames"
     ],
-    "stars": 16268,
+    "stars": 16295,
     "pushedAt": "2026-11-17T15:17:43Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 862584018,
@@ -4430,12 +4430,12 @@
       "mcp-server",
       "python"
     ],
-    "stars": 25003,
+    "stars": 25012,
     "pushedAt": "2026-11-17T09:38:48Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1061953414,
@@ -4445,12 +4445,12 @@
     "topics": [
       "agent-skills"
     ],
-    "stars": 202043,
+    "stars": 202494,
     "pushedAt": "2026-11-16T14:22:50Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-02T06:52:44.973Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1221429772,
@@ -4470,12 +4470,12 @@
       "presentation",
       "skill"
     ],
-    "stars": 8253,
+    "stars": 8277,
     "pushedAt": "2026-11-16T08:23:13Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1186742994,
@@ -4500,12 +4500,12 @@
       "tdd",
       "trae"
     ],
-    "stars": 8629,
+    "stars": 8636,
     "pushedAt": "2026-11-16T02:41:11Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1084853233,
@@ -4526,12 +4526,12 @@
       "gemini-skills",
       "skills"
     ],
-    "stars": 37620,
-    "pushedAt": "2026-11-15T18:23:24Z",
+    "stars": 37655,
+    "pushedAt": "2026-11-29T12:06:43Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1271560627,
@@ -4546,12 +4546,12 @@
       "launch-video",
       "video-generation"
     ],
-    "stars": 22869,
+    "stars": 22958,
     "pushedAt": "2026-11-15T17:07:46Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1183325896,
@@ -4566,12 +4566,12 @@
       "cursor",
       "design-engineering"
     ],
-    "stars": 61021,
-    "pushedAt": "2026-11-15T12:42:50Z",
+    "stars": 61324,
+    "pushedAt": "2026-11-29T17:58:00Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-16T07:19:43.868Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 959543974,
@@ -4592,12 +4592,12 @@
       "mcp-tools",
       "qwen-mcp"
     ],
-    "stars": 7873,
+    "stars": 7876,
     "pushedAt": "2026-11-14T04:16:03Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1261650101,
@@ -4641,12 +4641,12 @@
       "logo-design",
       "svg"
     ],
-    "stars": 8030,
+    "stars": 8142,
     "pushedAt": "2026-11-13T16:32:36Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1439372976,
@@ -4663,12 +4663,12 @@
       "sprite-sheet",
       "vfx"
     ],
-    "stars": 9801,
+    "stars": 10065,
     "pushedAt": "2026-11-13T08:43:39Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-09T07:14:00.924Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 956283541,
@@ -4683,12 +4683,12 @@
       "mcp",
       "mcp-server"
     ],
-    "stars": 7427,
+    "stars": 7430,
     "pushedAt": "2026-11-12T16:35:15Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 954963562,
@@ -4706,12 +4706,12 @@
       "modelcontextprotocol",
       "reverse-engineering"
     ],
-    "stars": 13622,
+    "stars": 13637,
     "pushedAt": "2026-11-12T11:01:58Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1302690078,
@@ -4728,12 +4728,12 @@
       "moxt",
       "svg"
     ],
-    "stars": 7025,
+    "stars": 7035,
     "pushedAt": "2026-11-12T08:29:24Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1264396304,
@@ -4747,12 +4747,12 @@
       "llm-agents",
       "python"
     ],
-    "stars": 10337,
+    "stars": 10383,
     "pushedAt": "2026-11-12T08:19:16Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1278883735,
@@ -4781,12 +4781,12 @@
       "unity",
       "unreal"
     ],
-    "stars": 12103,
-    "pushedAt": "2026-11-12T07:38:53Z",
+    "stars": 12384,
+    "pushedAt": "2026-11-30T08:07:53Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 492526669,
@@ -4803,12 +4803,12 @@
       "typescript",
       "ui-components"
     ],
-    "stars": 6547,
+    "stars": 6548,
     "pushedAt": "2026-11-11T17:46:56Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1170266927,
@@ -4824,12 +4824,12 @@
       "claude-cowork-plugin",
       "product-management"
     ],
-    "stars": 28381,
+    "stars": 28402,
     "pushedAt": "2026-11-08T23:10:04Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1217942969,
@@ -4854,12 +4854,12 @@
       "research-figures",
       "text-to-image"
     ],
-    "stars": 6214,
+    "stars": 6229,
     "pushedAt": "2026-11-08T22:34:08Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 881804112,
@@ -4870,12 +4870,12 @@
       "agent-skills",
       "xget"
     ],
-    "stars": 8218,
+    "stars": 8219,
     "pushedAt": "2026-11-05T08:47:34Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1117639997,
@@ -4885,12 +4885,12 @@
     "topics": [
       "agent-skills"
     ],
-    "stars": 27731,
+    "stars": 27762,
     "pushedAt": "2026-11-04T19:47:27Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 759799529,
@@ -4916,12 +4916,12 @@
       "vibe-workflow",
       "workflow"
     ],
-    "stars": 7570,
+    "stars": 7571,
     "pushedAt": "2026-11-02T09:51:50Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1155383451,
@@ -4941,12 +4941,12 @@
       "paid-advertising",
       "ppc"
     ],
-    "stars": 11418,
+    "stars": 11433,
     "pushedAt": "2026-11-01T21:08:14Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 930217913,
@@ -4965,7 +4965,7 @@
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1189234446,
@@ -4984,12 +4984,12 @@
       "nous-research",
       "skills"
     ],
-    "stars": 6087,
+    "stars": 6091,
     "pushedAt": "2026-10-27T14:12:42Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1202492868,
@@ -5018,12 +5018,12 @@
       "n8n",
       "remote-mcp"
     ],
-    "stars": 8353,
+    "stars": 8372,
     "pushedAt": "2026-10-27T08:57:57Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1350978527,
@@ -5052,12 +5052,12 @@
       "seo-mcp",
       "seo-mcp-server"
     ],
-    "stars": 10689,
+    "stars": 10721,
     "pushedAt": "2026-10-27T08:57:55Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1138946494,
@@ -5084,12 +5084,12 @@
       "meta-ads-mcp",
       "seo"
     ],
-    "stars": 8489,
+    "stars": 8513,
     "pushedAt": "2026-10-27T08:57:53Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1203670949,
@@ -5118,12 +5118,12 @@
       "pkm",
       "second-brain"
     ],
-    "stars": 16820,
+    "stars": 16844,
     "pushedAt": "2026-10-25T22:24:31Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1201947430,
@@ -5152,12 +5152,12 @@
       "prompt-engineering",
       "skills"
     ],
-    "stars": 10840,
+    "stars": 10843,
     "pushedAt": "2026-10-13T06:56:37Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-11-09T07:14:00.924Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1195828337,
@@ -5185,12 +5185,12 @@
       "openclaw",
       "personal-agent"
     ],
-    "stars": 26925,
+    "stars": 26948,
     "pushedAt": "2026-10-13T05:57:17Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1403115747,
@@ -5208,12 +5208,12 @@
       "reverse-engineering",
       "saas"
     ],
-    "stars": 10929,
+    "stars": 11006,
     "pushedAt": "2026-10-03T12:07:53Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1349601607,
@@ -5228,12 +5228,12 @@
       "model-context-protocol",
       "oauth"
     ],
-    "stars": 7736,
+    "stars": 7737,
     "pushedAt": "2026-10-01T05:19:24Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1105657641,
@@ -5254,12 +5254,12 @@
       "productivity",
       "tips-and-tricks"
     ],
-    "stars": 10407,
+    "stars": 10412,
     "pushedAt": "2026-09-25T03:50:54Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1078079172,
@@ -5285,12 +5285,12 @@
       "skill",
       "workflow-automation"
     ],
-    "stars": 80544,
+    "stars": 80655,
     "pushedAt": "2026-09-18T07:16:11Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1374005005,
@@ -5298,12 +5298,12 @@
     "url": "https://github.com/tamaratran/fast-jev-compaction",
     "description": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.",
     "topics": [],
-    "stars": 8034,
+    "stars": 8033,
     "pushedAt": "2026-09-18T04:45:31Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 935450522,
@@ -5320,12 +5320,12 @@
       "tailwindcss",
       "ui-components"
     ],
-    "stars": 6696,
+    "stars": 6698,
     "pushedAt": "2026-09-09T20:38:22Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1261571908,
@@ -5346,12 +5346,12 @@
       "social-media-research",
       "workflow-automation"
     ],
-    "stars": 8238,
+    "stars": 8346,
     "pushedAt": "2026-08-26T17:26:01Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1017550802,
@@ -5380,12 +5380,12 @@
       "pentesting",
       "pentesting-tools"
     ],
-    "stars": 13985,
+    "stars": 14006,
     "pushedAt": "2026-08-03T14:33:09Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 949523404,
@@ -5410,12 +5410,12 @@
       "mcp",
       "model-context-protocol"
     ],
-    "stars": 7135,
+    "stars": 7139,
     "pushedAt": "2026-07-26T07:14:26Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 130430977,
@@ -5441,12 +5441,12 @@
       "skills-sh",
       "skillsmp"
     ],
-    "stars": 17091,
+    "stars": 17090,
     "pushedAt": "2026-07-15T01:14:39Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 1196321162,
@@ -5454,12 +5454,12 @@
     "url": "https://github.com/openai/codex-plugin-cc",
     "description": "Use Codex from Claude Code to review code or delegate tasks.",
     "topics": [],
-    "stars": 35516,
+    "stars": 35546,
     "pushedAt": "2026-07-08T00:17:31Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 806192576,
@@ -5483,12 +5483,12 @@
       "ucp",
       "universal-commerce-protocol"
     ],
-    "stars": 7969,
+    "stars": 7970,
     "pushedAt": "2026-06-18T14:55:50Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 905016458,
@@ -5510,7 +5510,7 @@
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   },
   {
     "repositoryId": 944976593,
@@ -5532,11 +5532,11 @@
       "openapi",
       "windsurf"
     ],
-    "stars": 12032,
+    "stars": 12031,
     "pushedAt": "2025-11-24T14:51:54Z",
     "archived": false,
     "fork": false,
     "discoveredAt": "2026-10-26T23:01:35.896Z",
-    "lastSuccessfulAt": "2026-11-29T07:37:09.885Z"
+    "lastSuccessfulAt": "2026-11-30T08:35:08.756Z"
   }
 ]
