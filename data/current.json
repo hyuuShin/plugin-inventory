@@ -180,22 +180,22 @@
           "repositoryId": 1212769188,
           "fullName": "cathrynlavery/diagram-design",
           "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-          "stars": 80078,
+          "stars": 80086,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/cathrynlavery/diagram-design",
           "pushedAt": "2026-12-06T17:35:54Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "release": {
         "value": null,
         "status": "missing",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "activity": {
@@ -208,59 +208,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-14T08:25:55.989Z",
+              "start": "2026-09-14T08:58:39.224Z",
               "count": 22
             },
             {
-              "start": "2026-09-21T08:25:55.989Z",
+              "start": "2026-09-21T08:58:39.224Z",
               "count": 2
             },
             {
-              "start": "2026-09-28T08:25:55.989Z",
+              "start": "2026-09-28T08:58:39.224Z",
               "count": 44
             },
             {
-              "start": "2026-10-05T08:25:55.989Z",
+              "start": "2026-10-05T08:58:39.224Z",
               "count": 56
             },
             {
-              "start": "2026-10-12T08:25:55.989Z",
+              "start": "2026-10-12T08:58:39.224Z",
               "count": 74
             },
             {
-              "start": "2026-10-19T08:25:55.989Z",
-              "count": 36
+              "start": "2026-10-19T08:58:39.224Z",
+              "count": 38
             },
             {
-              "start": "2026-10-26T08:25:55.989Z",
-              "count": 16
+              "start": "2026-10-26T08:58:39.224Z",
+              "count": 14
             },
             {
-              "start": "2026-11-02T08:25:55.989Z",
+              "start": "2026-11-02T08:58:39.224Z",
               "count": 24
             },
             {
-              "start": "2026-11-09T08:25:55.989Z",
+              "start": "2026-11-09T08:58:39.224Z",
               "count": 32
             },
             {
-              "start": "2026-11-16T08:25:55.989Z",
+              "start": "2026-11-16T08:58:39.224Z",
               "count": 16
             },
             {
-              "start": "2026-11-23T08:25:55.989Z",
+              "start": "2026-11-23T08:58:39.224Z",
               "count": 18
             },
             {
-              "start": "2026-11-30T08:25:55.989Z",
+              "start": "2026-11-30T08:58:39.224Z",
               "count": 26
             }
           ],
           "complete": true
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "changes": {
@@ -268,7 +268,7 @@
         "releaseBaselineAvailable": true,
         "commitBaselineAvailable": true,
         "releaseChanged": false,
-        "commitChanged": true
+        "commitChanged": false
       }
     },
     {
@@ -287,15 +287,15 @@
           "repositoryId": 1136590548,
           "fullName": "affaan-m/ECC",
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "stars": 317886,
+          "stars": 317898,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/affaan-m/ECC",
           "pushedAt": "2026-12-07T04:56:18Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "release": {
@@ -307,8 +307,8 @@
           "scope": "repository"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "activity": {
@@ -321,59 +321,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-14T08:25:55.989Z",
+              "start": "2026-09-14T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-09-21T08:25:55.989Z",
+              "start": "2026-09-21T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-09-28T08:25:55.989Z",
+              "start": "2026-09-28T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-05T08:25:55.989Z",
+              "start": "2026-10-05T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-12T08:25:55.989Z",
+              "start": "2026-10-12T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-19T08:25:55.989Z",
+              "start": "2026-10-19T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-26T08:25:55.989Z",
+              "start": "2026-10-26T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-11-02T08:25:55.989Z",
+              "start": "2026-11-02T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-11-09T08:25:55.989Z",
+              "start": "2026-11-09T08:58:39.224Z",
               "count": 54
             },
             {
-              "start": "2026-11-16T08:25:55.989Z",
+              "start": "2026-11-16T08:58:39.224Z",
               "count": 314
             },
             {
-              "start": "2026-11-23T08:25:55.989Z",
+              "start": "2026-11-23T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-11-30T08:25:55.989Z",
+              "start": "2026-11-30T08:58:39.224Z",
               "count": 0
             }
           ],
           "complete": false
         },
         "status": "partial",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "changes": {
@@ -400,15 +400,15 @@
           "repositoryId": 1162099055,
           "fullName": "Leonxlnx/taste-skill",
           "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-          "stars": 126536,
+          "stars": 126542,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/Leonxlnx/taste-skill",
           "pushedAt": "2026-12-04T13:41:16Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "release": {
@@ -420,8 +420,8 @@
           "scope": "repository"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "activity": {
@@ -434,59 +434,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-14T08:25:55.989Z",
+              "start": "2026-09-14T08:58:39.224Z",
               "count": 7
             },
             {
-              "start": "2026-09-21T08:25:55.989Z",
+              "start": "2026-09-21T08:58:39.224Z",
               "count": 8
             },
             {
-              "start": "2026-09-28T08:25:55.989Z",
+              "start": "2026-09-28T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-10-05T08:25:55.989Z",
+              "start": "2026-10-05T08:58:39.224Z",
               "count": 29
             },
             {
-              "start": "2026-10-12T08:25:55.989Z",
+              "start": "2026-10-12T08:58:39.224Z",
               "count": 32
             },
             {
-              "start": "2026-10-19T08:25:55.989Z",
+              "start": "2026-10-19T08:58:39.224Z",
               "count": 27
             },
             {
-              "start": "2026-10-26T08:25:55.989Z",
+              "start": "2026-10-26T08:58:39.224Z",
               "count": 29
             },
             {
-              "start": "2026-11-02T08:25:55.989Z",
+              "start": "2026-11-02T08:58:39.224Z",
               "count": 26
             },
             {
-              "start": "2026-11-09T08:25:55.989Z",
+              "start": "2026-11-09T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-11-16T08:25:55.989Z",
+              "start": "2026-11-16T08:58:39.224Z",
               "count": 3
             },
             {
-              "start": "2026-11-23T08:25:55.989Z",
+              "start": "2026-11-23T08:58:39.224Z",
               "count": 4
             },
             {
-              "start": "2026-11-30T08:25:55.989Z",
+              "start": "2026-11-30T08:58:39.224Z",
               "count": 0
             }
           ],
           "complete": true
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "changes": {
@@ -513,15 +513,15 @@
           "repositoryId": 1073224795,
           "fullName": "obra/superpowers",
           "description": "An agentic skills framework & software development methodology that works.",
-          "stars": 334111,
+          "stars": 334122,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/obra/superpowers",
           "pushedAt": "2026-11-28T05:13:56Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "release": {
@@ -533,8 +533,8 @@
           "scope": "repository"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "activity": {
@@ -547,59 +547,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-14T08:25:55.989Z",
+              "start": "2026-09-14T08:58:39.224Z",
               "count": 1
             },
             {
-              "start": "2026-09-21T08:25:55.989Z",
+              "start": "2026-09-21T08:58:39.224Z",
               "count": 1
             },
             {
-              "start": "2026-09-28T08:25:55.989Z",
+              "start": "2026-09-28T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-10-05T08:25:55.989Z",
+              "start": "2026-10-05T08:58:39.224Z",
               "count": 1
             },
             {
-              "start": "2026-10-12T08:25:55.989Z",
+              "start": "2026-10-12T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-10-19T08:25:55.989Z",
+              "start": "2026-10-19T08:58:39.224Z",
               "count": 2
             },
             {
-              "start": "2026-10-26T08:25:55.989Z",
+              "start": "2026-10-26T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-11-02T08:25:55.989Z",
+              "start": "2026-11-02T08:58:39.224Z",
               "count": 1
             },
             {
-              "start": "2026-11-09T08:25:55.989Z",
+              "start": "2026-11-09T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-11-16T08:25:55.989Z",
+              "start": "2026-11-16T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-11-23T08:25:55.989Z",
+              "start": "2026-11-23T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-11-30T08:25:55.989Z",
+              "start": "2026-11-30T08:58:39.224Z",
               "count": 0
             }
           ],
           "complete": true
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "changes": {
@@ -626,15 +626,15 @@
           "repositoryId": 1097346685,
           "fullName": "pbakaus/impeccable",
           "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-          "stars": 123207,
+          "stars": 123215,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/pbakaus/impeccable",
-          "pushedAt": "2026-12-07T07:48:06Z"
+          "pushedAt": "2026-12-07T08:54:39Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "release": {
@@ -646,8 +646,8 @@
           "scope": "repository"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "activity": {
@@ -660,59 +660,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-14T08:25:55.989Z",
+              "start": "2026-09-14T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-09-21T08:25:55.989Z",
+              "start": "2026-09-21T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-09-28T08:25:55.989Z",
+              "start": "2026-09-28T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-05T08:25:55.989Z",
+              "start": "2026-10-05T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-12T08:25:55.989Z",
+              "start": "2026-10-12T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-19T08:25:55.989Z",
+              "start": "2026-10-19T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-26T08:25:55.989Z",
+              "start": "2026-10-26T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-11-02T08:25:55.989Z",
+              "start": "2026-11-02T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-11-09T08:25:55.989Z",
+              "start": "2026-11-09T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-11-16T08:25:55.989Z",
+              "start": "2026-11-16T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-11-23T08:25:55.989Z",
+              "start": "2026-11-23T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-11-30T08:25:55.989Z",
+              "start": "2026-11-30T08:58:39.224Z",
               "count": null
             }
           ],
           "complete": false
         },
         "status": "partial",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "changes": {
@@ -720,7 +720,7 @@
         "releaseBaselineAvailable": true,
         "commitBaselineAvailable": true,
         "releaseChanged": false,
-        "commitChanged": true
+        "commitChanged": false
       }
     },
     {
@@ -739,22 +739,22 @@
           "repositoryId": 1195360525,
           "fullName": "OpenMontageInc/OpenMontage",
           "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-          "stars": 86010,
+          "stars": 86016,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/OpenMontageInc/OpenMontage",
           "pushedAt": "2026-12-01T18:05:51Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "release": {
         "value": null,
         "status": "missing",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "activity": {
@@ -767,59 +767,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-14T08:25:55.989Z",
+              "start": "2026-09-14T08:58:39.224Z",
               "count": 4
             },
             {
-              "start": "2026-09-21T08:25:55.989Z",
+              "start": "2026-09-21T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-09-28T08:25:55.989Z",
+              "start": "2026-09-28T08:58:39.224Z",
               "count": 8
             },
             {
-              "start": "2026-10-05T08:25:55.989Z",
+              "start": "2026-10-05T08:58:39.224Z",
               "count": 13
             },
             {
-              "start": "2026-10-12T08:25:55.989Z",
+              "start": "2026-10-12T08:58:39.224Z",
               "count": 43
             },
             {
-              "start": "2026-10-19T08:25:55.989Z",
+              "start": "2026-10-19T08:58:39.224Z",
               "count": 33
             },
             {
-              "start": "2026-10-26T08:25:55.989Z",
+              "start": "2026-10-26T08:58:39.224Z",
               "count": 14
             },
             {
-              "start": "2026-11-02T08:25:55.989Z",
+              "start": "2026-11-02T08:58:39.224Z",
               "count": 134
             },
             {
-              "start": "2026-11-09T08:25:55.989Z",
+              "start": "2026-11-09T08:58:39.224Z",
               "count": 1
             },
             {
-              "start": "2026-11-16T08:25:55.989Z",
+              "start": "2026-11-16T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-11-23T08:25:55.989Z",
+              "start": "2026-11-23T08:58:39.224Z",
               "count": 0
             },
             {
-              "start": "2026-11-30T08:25:55.989Z",
+              "start": "2026-11-30T08:58:39.224Z",
               "count": 1
             }
           ],
           "complete": true
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "changes": {
@@ -846,15 +846,15 @@
           "repositoryId": 1181567753,
           "fullName": "getopenscreen/openscreen",
           "description": "Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained.",
-          "stars": 8983,
+          "stars": 8985,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/getopenscreen/openscreen",
           "pushedAt": "2026-12-06T18:18:23Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "release": {
@@ -866,8 +866,8 @@
           "scope": "repository"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "activity": {
@@ -880,59 +880,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-14T08:25:55.989Z",
+              "start": "2026-09-14T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-09-21T08:25:55.989Z",
+              "start": "2026-09-21T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-09-28T08:25:55.989Z",
+              "start": "2026-09-28T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-05T08:25:55.989Z",
+              "start": "2026-10-05T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-12T08:25:55.989Z",
+              "start": "2026-10-12T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-19T08:25:55.989Z",
+              "start": "2026-10-19T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-10-26T08:25:55.989Z",
+              "start": "2026-10-26T08:58:39.224Z",
               "count": null
             },
             {
-              "start": "2026-11-02T08:25:55.989Z",
+              "start": "2026-11-02T08:58:39.224Z",
               "count": 68
             },
             {
-              "start": "2026-11-09T08:25:55.989Z",
+              "start": "2026-11-09T08:58:39.224Z",
               "count": 173
             },
             {
-              "start": "2026-11-16T08:25:55.989Z",
+              "start": "2026-11-16T08:58:39.224Z",
               "count": 150
             },
             {
-              "start": "2026-11-23T08:25:55.989Z",
+              "start": "2026-11-23T08:58:39.224Z",
               "count": 34
             },
             {
-              "start": "2026-11-30T08:25:55.989Z",
+              "start": "2026-11-30T08:58:39.224Z",
               "count": 58
             }
           ],
           "complete": false
         },
         "status": "partial",
-        "attemptedAt": "2026-12-07T08:25:55.989Z",
-        "succeededAt": "2026-12-07T08:25:55.989Z",
+        "attemptedAt": "2026-12-07T08:58:39.224Z",
+        "succeededAt": "2026-12-07T08:58:39.224Z",
         "errorCode": null
       },
       "changes": {
@@ -945,15 +945,15 @@
     }
   ],
   "weekly": {
-    "weekId": "2026-11-30",
-    "publishedAt": "2026-11-30T09:01:59.802Z",
+    "weekId": "2026-12-07",
+    "publishedAt": "2026-12-07T08:58:39.224Z",
     "status": "partial",
     "growth": [
       {
         "repositoryId": 1209966933,
         "fullName": "morluto/rea",
         "url": "https://github.com/morluto/rea",
-        "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "topics": [
           "agent-skills",
           "ai",
@@ -976,16 +976,16 @@
           "touhou",
           "typescript"
         ],
-        "stars": 483917,
-        "pushedAt": "2026-11-30T08:52:14Z",
+        "stars": 491847,
+        "pushedAt": "2026-12-07T08:56:32Z",
         "archived": false,
         "fork": false,
         "discoveredAt": "2026-10-26T23:01:35.896Z",
-        "lastSuccessfulAt": "2026-11-30T09:01:59.802Z",
-        "baselineStars": 474620,
-        "baselineAt": "2026-11-23T08:16:34.277Z",
-        "observedAt": "2026-11-30T09:01:59.802Z",
-        "delta": 9297
+        "lastSuccessfulAt": "2026-12-07T08:58:39.224Z",
+        "baselineStars": 483917,
+        "baselineAt": "2026-11-30T09:01:59.802Z",
+        "observedAt": "2026-12-07T08:58:39.224Z",
+        "delta": 7930
       },
       {
         "repositoryId": 1266797999,
@@ -1004,109 +1004,17 @@
           "prompt-engineering",
           "yagni"
         ],
-        "stars": 201748,
+        "stars": 206202,
         "pushedAt": "2026-11-22T02:31:58Z",
         "archived": false,
         "fork": false,
         "discoveredAt": "2026-10-26T23:01:35.896Z",
-        "lastSuccessfulAt": "2026-11-30T09:01:59.802Z",
-        "baselineStars": 197096,
-        "baselineAt": "2026-11-23T08:16:34.277Z",
-        "observedAt": "2026-11-30T09:01:59.802Z",
-        "delta": 4652
+        "lastSuccessfulAt": "2026-12-07T08:58:39.224Z",
+        "baselineStars": 201748,
+        "baselineAt": "2026-11-30T09:01:59.802Z",
+        "observedAt": "2026-12-07T08:58:39.224Z",
+        "delta": 4454
       },
-      {
-        "repositoryId": 1346499044,
-        "fullName": "jub0t/Concat",
-        "url": "https://github.com/jub0t/Concat",
-        "description": "The open-source CapCut alternative.",
-        "topics": [
-          "ffmpeg",
-          "free-video-editor",
-          "model-context-protocol",
-          "non-linear-editor",
-          "offline-first",
-          "open-source-video-editor",
-          "self-hosted",
-          "video-editing",
-          "video-editing-automation",
-          "video-editing-software",
-          "video-editing-tools",
-          "video-editor",
-          "voice-cloning",
-          "youtube-automation",
-          "youtube-shorts"
-        ],
-        "stars": 23448,
-        "pushedAt": "2026-11-30T09:00:13Z",
-        "archived": false,
-        "fork": false,
-        "discoveredAt": "2026-10-26T23:01:35.896Z",
-        "lastSuccessfulAt": "2026-11-30T09:01:59.802Z",
-        "baselineStars": 19710,
-        "baselineAt": "2026-11-23T08:16:34.277Z",
-        "observedAt": "2026-11-30T09:01:59.802Z",
-        "delta": 3738
-      },
-      {
-        "repositoryId": 1061953414,
-        "fullName": "anthropics/skills",
-        "url": "https://github.com/anthropics/skills",
-        "description": "Public repository for Agent Skills",
-        "topics": [
-          "agent-skills"
-        ],
-        "stars": 202504,
-        "pushedAt": "2026-11-16T14:22:50Z",
-        "archived": false,
-        "fork": false,
-        "discoveredAt": "2026-11-02T06:52:44.973Z",
-        "lastSuccessfulAt": "2026-11-30T09:01:59.802Z",
-        "baselineStars": 199162,
-        "baselineAt": "2026-11-23T08:16:34.277Z",
-        "observedAt": "2026-11-30T09:01:59.802Z",
-        "delta": 3342
-      },
-      {
-        "repositoryId": 1284653133,
-        "fullName": "xerj-org/xerj",
-        "url": "https://github.com/xerj-org/xerj",
-        "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
-        "topics": [
-          "agent-memory",
-          "ai-agents",
-          "bm25",
-          "claude-code",
-          "cli",
-          "code-search",
-          "cursor",
-          "database",
-          "elasticsearch",
-          "full-text-search",
-          "hybrid-search",
-          "jsonl",
-          "local-first",
-          "mcp",
-          "mcp-server",
-          "model-context-protocol",
-          "rag",
-          "rust",
-          "search-engine",
-          "vector-search"
-        ],
-        "stars": 22824,
-        "pushedAt": "2026-11-30T08:33:27Z",
-        "archived": false,
-        "fork": false,
-        "discoveredAt": "2026-10-26T23:01:35.896Z",
-        "lastSuccessfulAt": "2026-11-30T09:01:59.802Z",
-        "baselineStars": 19508,
-        "baselineAt": "2026-11-23T08:16:34.277Z",
-        "observedAt": "2026-11-30T09:01:59.802Z",
-        "delta": 3316
-      }
-    ],
-    "newcomers": [
       {
         "repositoryId": 1177402105,
         "fullName": "heygen-com/hyperframes",
@@ -1134,19 +1042,22 @@
           "video-editor",
           "video-generation"
         ],
-        "stars": 92959,
-        "pushedAt": "2026-11-30T08:59:41Z",
+        "stars": 96847,
+        "pushedAt": "2026-12-07T08:55:05Z",
         "archived": false,
         "fork": false,
         "discoveredAt": "2026-11-23T08:16:34.277Z",
-        "lastSuccessfulAt": "2026-11-30T09:01:59.802Z",
-        "delta": null
+        "lastSuccessfulAt": "2026-12-07T08:58:39.224Z",
+        "baselineStars": 92959,
+        "baselineAt": "2026-11-30T09:01:59.802Z",
+        "observedAt": "2026-12-07T08:58:39.224Z",
+        "delta": 3888
       },
       {
         "repositoryId": 1140843380,
         "fullName": "mvanhorn/last30days-skill",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "topics": [
           "agent-skills",
           "artificial-intelligence",
@@ -1169,113 +1080,160 @@
           "twitter",
           "youtube"
         ],
-        "stars": 77778,
-        "pushedAt": "2026-11-30T06:40:20Z",
+        "stars": 81625,
+        "pushedAt": "2026-12-07T08:22:58Z",
         "archived": false,
         "fork": false,
         "discoveredAt": "2026-11-23T08:16:34.277Z",
-        "lastSuccessfulAt": "2026-11-30T09:01:59.802Z",
-        "delta": null
+        "lastSuccessfulAt": "2026-12-07T08:58:39.224Z",
+        "baselineStars": 77778,
+        "baselineAt": "2026-11-30T09:01:59.802Z",
+        "observedAt": "2026-12-07T08:58:39.224Z",
+        "delta": 3847
       },
       {
-        "repositoryId": 83050680,
-        "fullName": "eclipse-theia/theia",
-        "url": "https://github.com/eclipse-theia/theia",
-        "description": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE.",
+        "repositoryId": 1389011744,
+        "fullName": "lemomo-ai/lemo-opuscar",
+        "url": "https://github.com/lemomo-ai/lemo-opuscar",
+        "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
         "topics": [
           "agent-skills",
-          "agentic-ai",
-          "ai",
           "ai-agents",
-          "ai-harness",
-          "ai-native",
-          "cloud-ide",
-          "editor",
-          "electron",
-          "ide",
-          "ide-framework",
-          "language-server-protocol",
-          "llm",
-          "mcp",
-          "model-context-protocol",
-          "typescript"
+          "ai-short-film",
+          "ai-video",
+          "animation",
+          "canvas",
+          "claude",
+          "claude-code",
+          "claude-code-plugin",
+          "claude-code-skill",
+          "creative-coding",
+          "ffmpeg",
+          "filmmaking",
+          "motion-graphics",
+          "opus-5-5",
+          "prompt-library",
+          "text-to-speech",
+          "threejs",
+          "video-production",
+          "webgl"
         ],
-        "stars": 21801,
-        "pushedAt": "2026-11-30T08:53:55Z",
+        "stars": 26520,
+        "pushedAt": "2026-11-26T09:48:06Z",
         "archived": false,
         "fork": false,
-        "discoveredAt": "2026-11-23T08:16:34.277Z",
-        "lastSuccessfulAt": "2026-11-30T09:01:59.802Z",
-        "delta": null
-      },
+        "discoveredAt": "2026-10-26T23:01:35.896Z",
+        "lastSuccessfulAt": "2026-12-07T08:58:39.224Z",
+        "baselineStars": 22988,
+        "baselineAt": "2026-11-30T09:01:59.802Z",
+        "observedAt": "2026-12-07T08:58:39.224Z",
+        "delta": 3532
+      }
+    ],
+    "newcomers": [
       {
-        "repositoryId": 1155576139,
-        "fullName": "rocketride-org/rocketride-server",
-        "url": "https://github.com/rocketride-org/rocketride-server",
-        "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+        "repositoryId": 1015815983,
+        "fullName": "zhouxiaoka/autoclip",
+        "url": "https://github.com/zhouxiaoka/autoclip",
+        "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
         "topics": [
-          "agent-framework",
-          "agent-harness",
-          "agent-orchestration",
-          "agentic-ai",
-          "ai-agents",
-          "ai-observability",
-          "cpp",
-          "document-processing",
-          "llm",
-          "llmops",
+          "ai-agent",
+          "ai-video-editor",
+          "claude-code",
+          "content-repurposing",
+          "desktop-app",
+          "douyin",
+          "instagram-reels",
+          "local-first",
           "mcp",
           "mcp-server",
-          "meta-harness",
-          "model-context-protocol",
           "open-source",
-          "rag",
-          "self-hosted",
-          "visual-programming",
-          "vscode-extension",
-          "workflow-engine"
+          "opusclip-alternative",
+          "podcast",
+          "subtitles",
+          "tiktok",
+          "video-clipping",
+          "video-editing-software",
+          "whisper",
+          "xiaohongshu",
+          "youtube-shorts"
         ],
-        "stars": 19951,
-        "pushedAt": "2026-11-30T08:52:19Z",
+        "stars": 22837,
+        "pushedAt": "2026-12-07T07:22:36Z",
         "archived": false,
         "fork": false,
-        "discoveredAt": "2026-11-23T08:16:34.277Z",
-        "lastSuccessfulAt": "2026-11-30T09:01:59.802Z",
+        "discoveredAt": "2026-11-30T09:01:59.802Z",
+        "lastSuccessfulAt": "2026-12-07T08:58:39.224Z",
         "delta": null
       },
       {
-        "repositoryId": 1459971684,
-        "fullName": "erkamyaman/rust-anything",
-        "url": "https://github.com/erkamyaman/rust-anything",
-        "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+        "repositoryId": 835975784,
+        "fullName": "MODSetter/SurfSense",
+        "url": "https://github.com/MODSetter/SurfSense",
+        "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
         "topics": [
-          "agent-skills",
-          "claude-code",
-          "cli",
-          "code-migration",
-          "codex",
-          "ffi",
-          "golang",
-          "java",
-          "javascript",
+          "air-gapped",
+          "document-ai",
+          "electron",
+          "flashcards",
+          "legal-ai",
+          "local-ai",
+          "local-first",
+          "local-llm",
           "mcp",
-          "migration",
-          "napi",
-          "performance",
-          "porting",
-          "pyo3",
-          "python",
-          "rewrite",
-          "ruby",
-          "rust",
-          "typescript"
+          "mcp-server",
+          "notebooklm",
+          "notebooklm-alternative",
+          "notebooklm-mcp",
+          "offline",
+          "ollama",
+          "privacy",
+          "private-ai",
+          "rag",
+          "self-hosted",
+          "self-hosted-ai"
         ],
-        "stars": 11758,
-        "pushedAt": "2026-11-30T09:00:45Z",
+        "stars": 17420,
+        "pushedAt": "2026-12-06T23:39:54Z",
         "archived": false,
         "fork": false,
-        "discoveredAt": "2026-11-23T08:16:34.277Z",
-        "lastSuccessfulAt": "2026-11-30T09:01:59.802Z",
+        "discoveredAt": "2026-11-30T09:01:59.802Z",
+        "lastSuccessfulAt": "2026-12-07T08:58:39.224Z",
+        "delta": null
+      },
+      {
+        "repositoryId": 1119542383,
+        "fullName": "mutonby/openshorts",
+        "url": "https://github.com/mutonby/openshorts",
+        "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
+        "topics": [
+          "agent-skills",
+          "ai-clip-generator",
+          "ai-clipping",
+          "ai-video-editor",
+          "auto-reframe",
+          "clip-generator",
+          "mcp-server",
+          "open-source",
+          "opus-clip-alternative",
+          "podcast-clips",
+          "reels",
+          "self-hosted",
+          "shorts",
+          "tiktok",
+          "ugc-platform",
+          "video-clipping",
+          "video-editing",
+          "video-generation",
+          "video-to-shorts",
+          "youtube-shorts"
+        ],
+        "stars": 10322,
+        "pushedAt": "2026-12-06T14:45:25Z",
+        "archived": false,
+        "fork": false,
+        "discoveredAt": "2026-11-30T09:01:59.802Z",
+        "lastSuccessfulAt": "2026-12-07T08:58:39.224Z",
         "delta": null
       }
     ],
@@ -1287,15 +1245,15 @@
     }
   },
   "run": {
-    "lastAttemptAt": "2026-12-07T08:25:55.989Z",
-    "lastSuccessfulAt": "2026-12-07T08:25:55.989Z",
+    "lastAttemptAt": "2026-12-07T08:58:39.224Z",
+    "lastSuccessfulAt": "2026-12-07T08:58:39.224Z",
     "lastPublishedAt": "2026-12-07T08:27:05.635Z",
     "status": "partial",
-    "workflowUrl": "https://github.com/hyuuShin/plugin-inventory/actions/runs/47780229777",
+    "workflowUrl": "https://github.com/hyuuShin/plugin-inventory/actions/runs/47785303818",
     "errors": [
+      "tool_6_activity_partial",
       "tool_3_activity_partial",
       "tool_8_activity_partial",
-      "tool_6_activity_partial",
       "candidate_1261650101"
     ]
   }
