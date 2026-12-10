@@ -1247,7 +1247,7 @@
   "run": {
     "lastAttemptAt": "2026-12-10T14:33:15.661Z",
     "lastSuccessfulAt": "2026-12-10T14:33:15.661Z",
-    "lastPublishedAt": "2026-12-09T11:37:01.898Z",
+    "lastPublishedAt": "2026-12-10T14:34:20.987Z",
     "status": "partial",
     "workflowUrl": "https://github.com/hyuuShin/plugin-inventory/actions/runs/48569127077",
     "errors": [
