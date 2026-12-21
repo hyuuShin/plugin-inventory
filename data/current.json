@@ -180,22 +180,22 @@
           "repositoryId": 1212769188,
           "fullName": "cathrynlavery/diagram-design",
           "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-          "stars": 83052,
+          "stars": 83270,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/cathrynlavery/diagram-design",
           "pushedAt": "2026-12-19T23:24:47Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "release": {
         "value": null,
         "status": "missing",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "activity": {
@@ -208,59 +208,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-27T05:12:56.569Z",
+              "start": "2026-09-28T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-04T05:12:56.569Z",
-              "count": 66
+              "start": "2026-10-05T05:49:06.984Z",
+              "count": 56
             },
             {
-              "start": "2026-10-11T05:12:56.569Z",
+              "start": "2026-10-12T05:49:06.984Z",
               "count": 74
             },
             {
-              "start": "2026-10-18T05:12:56.569Z",
-              "count": 20
+              "start": "2026-10-19T05:49:06.984Z",
+              "count": 36
             },
             {
-              "start": "2026-10-25T05:12:56.569Z",
-              "count": 32
+              "start": "2026-10-26T05:49:06.984Z",
+              "count": 16
             },
             {
-              "start": "2026-11-01T05:12:56.569Z",
-              "count": 12
-            },
-            {
-              "start": "2026-11-08T05:12:56.569Z",
-              "count": 44
-            },
-            {
-              "start": "2026-11-15T05:12:56.569Z",
-              "count": 12
-            },
-            {
-              "start": "2026-11-22T05:12:56.569Z",
-              "count": 22
-            },
-            {
-              "start": "2026-11-29T05:12:56.569Z",
+              "start": "2026-11-02T05:49:06.984Z",
               "count": 24
             },
             {
-              "start": "2026-12-06T05:12:56.569Z",
-              "count": 104
+              "start": "2026-11-09T05:49:06.984Z",
+              "count": 32
             },
             {
-              "start": "2026-12-13T05:12:56.569Z",
-              "count": 60
+              "start": "2026-11-16T05:49:06.984Z",
+              "count": 16
+            },
+            {
+              "start": "2026-11-23T05:49:06.984Z",
+              "count": 18
+            },
+            {
+              "start": "2026-11-30T05:49:06.984Z",
+              "count": 26
+            },
+            {
+              "start": "2026-12-07T05:49:06.984Z",
+              "count": 110
+            },
+            {
+              "start": "2026-12-14T05:49:06.984Z",
+              "count": 52
             }
           ],
           "complete": false
         },
         "status": "partial",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "changes": {
@@ -268,7 +268,7 @@
         "releaseBaselineAvailable": true,
         "commitBaselineAvailable": true,
         "releaseChanged": false,
-        "commitChanged": true
+        "commitChanged": false
       }
     },
     {
@@ -287,15 +287,15 @@
           "repositoryId": 1136590548,
           "fullName": "affaan-m/ECC",
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "stars": 325243,
+          "stars": 325850,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/affaan-m/ECC",
-          "pushedAt": "2026-12-19T10:14:38Z"
+          "pushedAt": "2026-12-21T04:56:54Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "release": {
@@ -307,73 +307,73 @@
           "scope": "repository"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "activity": {
         "value": {
           "scopeType": "repository",
           "scopePath": "",
-          "lastCommitSha": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
-          "lastCommitDate": "2026-12-19T10:14:38Z",
-          "lastCommitUrl": "https://github.com/affaan-m/ECC/commit/794513ac4b188d2bca645a9e44e258c89c8ba92e",
+          "lastCommitSha": "58749dcbb288910eafe63fe521fe4180beb05596",
+          "lastCommitDate": "2026-12-20T15:03:28Z",
+          "lastCommitUrl": "https://github.com/affaan-m/ECC/commit/58749dcbb288910eafe63fe521fe4180beb05596",
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-27T05:12:56.569Z",
+              "start": "2026-09-28T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-04T05:12:56.569Z",
+              "start": "2026-10-05T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-11T05:12:56.569Z",
+              "start": "2026-10-12T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-18T05:12:56.569Z",
+              "start": "2026-10-19T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-25T05:12:56.569Z",
+              "start": "2026-10-26T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-01T05:12:56.569Z",
+              "start": "2026-11-02T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-08T05:12:56.569Z",
+              "start": "2026-11-09T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-15T05:12:56.569Z",
+              "start": "2026-11-16T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-22T05:12:56.569Z",
+              "start": "2026-11-23T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-29T05:12:56.569Z",
+              "start": "2026-11-30T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-12-06T05:12:56.569Z",
+              "start": "2026-12-07T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-12-13T05:12:56.569Z",
+              "start": "2026-12-14T05:49:06.984Z",
               "count": null
             }
           ],
           "complete": false
         },
         "status": "partial",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "changes": {
@@ -400,15 +400,15 @@
           "repositoryId": 1162099055,
           "fullName": "Leonxlnx/taste-skill",
           "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-          "stars": 131411,
+          "stars": 131769,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/Leonxlnx/taste-skill",
-          "pushedAt": "2026-12-20T05:12:22Z"
+          "pushedAt": "2026-12-21T05:48:47Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "release": {
@@ -420,8 +420,8 @@
           "scope": "repository"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "activity": {
@@ -434,59 +434,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-27T05:12:56.569Z",
+              "start": "2026-09-28T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-04T05:12:56.569Z",
+              "start": "2026-10-05T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-11T05:12:56.569Z",
+              "start": "2026-10-12T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-18T05:12:56.569Z",
+              "start": "2026-10-19T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-25T05:12:56.569Z",
+              "start": "2026-10-26T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-01T05:12:56.569Z",
+              "start": "2026-11-02T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-08T05:12:56.569Z",
+              "start": "2026-11-09T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-15T05:12:56.569Z",
+              "start": "2026-11-16T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-22T05:12:56.569Z",
+              "start": "2026-11-23T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-29T05:12:56.569Z",
+              "start": "2026-11-30T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-12-06T05:12:56.569Z",
+              "start": "2026-12-07T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-12-13T05:12:56.569Z",
-              "count": 323
+              "start": "2026-12-14T05:49:06.984Z",
+              "count": 259
             }
           ],
           "complete": false
         },
         "status": "partial",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "changes": {
@@ -513,15 +513,15 @@
           "repositoryId": 1073224795,
           "fullName": "obra/superpowers",
           "description": "An agentic skills framework & software development methodology that works.",
-          "stars": 340966,
+          "stars": 341419,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/obra/superpowers",
           "pushedAt": "2026-12-18T17:52:18Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "release": {
@@ -533,8 +533,8 @@
           "scope": "repository"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "activity": {
@@ -547,59 +547,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-27T05:12:56.569Z",
+              "start": "2026-09-28T05:49:06.984Z",
               "count": 0
             },
             {
-              "start": "2026-10-04T05:12:56.569Z",
+              "start": "2026-10-05T05:49:06.984Z",
               "count": 1
             },
             {
-              "start": "2026-10-11T05:12:56.569Z",
+              "start": "2026-10-12T05:49:06.984Z",
               "count": 0
             },
             {
-              "start": "2026-10-18T05:12:56.569Z",
+              "start": "2026-10-19T05:49:06.984Z",
               "count": 2
             },
             {
-              "start": "2026-10-25T05:12:56.569Z",
+              "start": "2026-10-26T05:49:06.984Z",
               "count": 0
             },
             {
-              "start": "2026-11-01T05:12:56.569Z",
+              "start": "2026-11-02T05:49:06.984Z",
               "count": 1
             },
             {
-              "start": "2026-11-08T05:12:56.569Z",
+              "start": "2026-11-09T05:49:06.984Z",
               "count": 0
             },
             {
-              "start": "2026-11-15T05:12:56.569Z",
+              "start": "2026-11-16T05:49:06.984Z",
               "count": 0
             },
             {
-              "start": "2026-11-22T05:12:56.569Z",
+              "start": "2026-11-23T05:49:06.984Z",
               "count": 0
             },
             {
-              "start": "2026-11-29T05:12:56.569Z",
+              "start": "2026-11-30T05:49:06.984Z",
               "count": 0
             },
             {
-              "start": "2026-12-06T05:12:56.569Z",
+              "start": "2026-12-07T05:49:06.984Z",
               "count": 1
             },
             {
-              "start": "2026-12-13T05:12:56.569Z",
+              "start": "2026-12-14T05:49:06.984Z",
               "count": 0
             }
           ],
           "complete": true
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "changes": {
@@ -626,15 +626,15 @@
           "repositoryId": 1097346685,
           "fullName": "pbakaus/impeccable",
           "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-          "stars": 128599,
+          "stars": 128975,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/pbakaus/impeccable",
-          "pushedAt": "2026-12-20T04:11:52Z"
+          "pushedAt": "2026-12-21T02:13:23Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "release": {
@@ -646,80 +646,80 @@
           "scope": "repository"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "activity": {
         "value": {
           "scopeType": "repository",
           "scopePath": "",
-          "lastCommitSha": "0c75515e949244d9e1f6b5e4f0ef8cf8b3a8e19d",
-          "lastCommitDate": "2026-12-20T03:52:32Z",
-          "lastCommitUrl": "https://github.com/pbakaus/impeccable/commit/0c75515e949244d9e1f6b5e4f0ef8cf8b3a8e19d",
+          "lastCommitSha": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f",
+          "lastCommitDate": "2026-12-20T05:22:53Z",
+          "lastCommitUrl": "https://github.com/pbakaus/impeccable/commit/ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f",
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-27T05:12:56.569Z",
+              "start": "2026-09-28T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-04T05:12:56.569Z",
+              "start": "2026-10-05T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-11T05:12:56.569Z",
+              "start": "2026-10-12T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-18T05:12:56.569Z",
+              "start": "2026-10-19T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-25T05:12:56.569Z",
+              "start": "2026-10-26T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-01T05:12:56.569Z",
+              "start": "2026-11-02T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-08T05:12:56.569Z",
+              "start": "2026-11-09T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-15T05:12:56.569Z",
+              "start": "2026-11-16T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-22T05:12:56.569Z",
+              "start": "2026-11-23T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-29T05:12:56.569Z",
+              "start": "2026-11-30T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-12-06T05:12:56.569Z",
+              "start": "2026-12-07T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-12-13T05:12:56.569Z",
-              "count": 463
+              "start": "2026-12-14T05:49:06.984Z",
+              "count": 351
             }
           ],
           "complete": false
         },
         "status": "partial",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "changes": {
         "baselineAvailable": true,
         "releaseBaselineAvailable": true,
         "commitBaselineAvailable": true,
-        "releaseChanged": true,
+        "releaseChanged": false,
         "commitChanged": true
       }
     },
@@ -739,22 +739,22 @@
           "repositoryId": 1195360525,
           "fullName": "OpenMontageInc/OpenMontage",
           "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-          "stars": 89792,
+          "stars": 90070,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/OpenMontageInc/OpenMontage",
           "pushedAt": "2026-12-18T17:19:47Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "release": {
         "value": null,
         "status": "missing",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "activity": {
@@ -767,59 +767,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-27T05:12:56.569Z",
-              "count": 7
+              "start": "2026-09-28T05:49:06.984Z",
+              "count": 8
             },
             {
-              "start": "2026-10-04T05:12:56.569Z",
+              "start": "2026-10-05T05:49:06.984Z",
+              "count": 13
+            },
+            {
+              "start": "2026-10-12T05:49:06.984Z",
+              "count": 43
+            },
+            {
+              "start": "2026-10-19T05:49:06.984Z",
+              "count": 33
+            },
+            {
+              "start": "2026-10-26T05:49:06.984Z",
               "count": 11
             },
             {
-              "start": "2026-10-11T05:12:56.569Z",
-              "count": 42
+              "start": "2026-11-02T05:49:06.984Z",
+              "count": 136
             },
             {
-              "start": "2026-10-18T05:12:56.569Z",
-              "count": 35
-            },
-            {
-              "start": "2026-10-25T05:12:56.569Z",
-              "count": 11
-            },
-            {
-              "start": "2026-11-01T05:12:56.569Z",
-              "count": 138
-            },
-            {
-              "start": "2026-11-08T05:12:56.569Z",
+              "start": "2026-11-09T05:49:06.984Z",
               "count": 1
             },
             {
-              "start": "2026-11-15T05:12:56.569Z",
+              "start": "2026-11-16T05:49:06.984Z",
               "count": 1
             },
             {
-              "start": "2026-11-22T05:12:56.569Z",
+              "start": "2026-11-23T05:49:06.984Z",
               "count": 0
             },
             {
-              "start": "2026-11-29T05:12:56.569Z",
+              "start": "2026-11-30T05:49:06.984Z",
               "count": 1
             },
             {
-              "start": "2026-12-06T05:12:56.569Z",
+              "start": "2026-12-07T05:49:06.984Z",
               "count": 6
             },
             {
-              "start": "2026-12-13T05:12:56.569Z",
+              "start": "2026-12-14T05:49:06.984Z",
               "count": 21
             }
           ],
           "complete": true
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "changes": {
@@ -846,15 +846,15 @@
           "repositoryId": 1181567753,
           "fullName": "getopenscreen/openscreen",
           "description": "Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained.",
-          "stars": 9729,
+          "stars": 9775,
           "archived": false,
           "defaultBranch": "main",
           "url": "https://github.com/getopenscreen/openscreen",
-          "pushedAt": "2026-12-19T23:36:34Z"
+          "pushedAt": "2026-12-20T23:25:28Z"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "release": {
@@ -866,8 +866,8 @@
           "scope": "repository"
         },
         "status": "ok",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "activity": {
@@ -880,59 +880,59 @@
           "pathExists": true,
           "bins": [
             {
-              "start": "2026-09-27T05:12:56.569Z",
+              "start": "2026-09-28T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-04T05:12:56.569Z",
+              "start": "2026-10-05T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-11T05:12:56.569Z",
+              "start": "2026-10-12T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-18T05:12:56.569Z",
+              "start": "2026-10-19T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-10-25T05:12:56.569Z",
+              "start": "2026-10-26T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-01T05:12:56.569Z",
+              "start": "2026-11-02T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-08T05:12:56.569Z",
+              "start": "2026-11-09T05:49:06.984Z",
               "count": null
             },
             {
-              "start": "2026-11-15T05:12:56.569Z",
-              "count": 123
+              "start": "2026-11-16T05:49:06.984Z",
+              "count": 63
             },
             {
-              "start": "2026-11-22T05:12:56.569Z",
-              "count": 117
+              "start": "2026-11-23T05:49:06.984Z",
+              "count": 116
             },
             {
-              "start": "2026-11-29T05:12:56.569Z",
-              "count": 66
+              "start": "2026-11-30T05:49:06.984Z",
+              "count": 63
             },
             {
-              "start": "2026-12-06T05:12:56.569Z",
+              "start": "2026-12-07T05:49:06.984Z",
               "count": 111
             },
             {
-              "start": "2026-12-13T05:12:56.569Z",
+              "start": "2026-12-14T05:49:06.984Z",
               "count": 0
             }
           ],
           "complete": false
         },
         "status": "partial",
-        "attemptedAt": "2026-12-20T05:12:56.569Z",
-        "succeededAt": "2026-12-20T05:12:56.569Z",
+        "attemptedAt": "2026-12-21T05:49:06.984Z",
+        "succeededAt": "2026-12-21T05:49:06.984Z",
         "errorCode": null
       },
       "changes": {
@@ -1139,17 +1139,17 @@
     }
   },
   "run": {
-    "lastAttemptAt": "2026-12-20T05:12:56.569Z",
-    "lastSuccessfulAt": "2026-12-20T05:12:56.569Z",
+    "lastAttemptAt": "2026-12-21T05:49:06.984Z",
+    "lastSuccessfulAt": "2026-12-21T05:49:06.984Z",
     "lastPublishedAt": "2026-12-20T05:14:22.792Z",
     "status": "partial",
-    "workflowUrl": "https://github.com/hyuuShin/plugin-inventory/actions/runs/50584677888",
+    "workflowUrl": "https://github.com/hyuuShin/plugin-inventory/actions/runs/50738049149",
     "errors": [
-      "tool_3_activity_partial",
       "tool_2_activity_partial",
       "tool_4_activity_partial",
-      "tool_8_activity_partial",
-      "tool_6_activity_partial"
+      "tool_3_activity_partial",
+      "tool_6_activity_partial",
+      "tool_8_activity_partial"
     ]
   }
 }
