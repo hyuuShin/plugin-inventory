@@ -195184,5 +195184,2917 @@
       "activity": false
     },
     "starsObservedAt": "2027-01-01T07:05:57.156Z"
+  },
+  {
+    "repositoryId": 3314,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 15922,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 19537979,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10923,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 68968979,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 19264,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 77145066,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 16367,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 83050680,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 21870,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 130430977,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 17108,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 193215554,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 216264,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 244694886,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 13624,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 249995750,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 47115,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 305646330,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8201,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 306829688,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 25516,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 340339997,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 12028,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 391740664,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 16229,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 403559729,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8421,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 425387994,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 22242,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 475337801,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7156,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 512334495,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8857,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 525443495,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 9383,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 569959091,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 21554,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 572570113,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 17051,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 573661753,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 26432,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 631285104,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 9099,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 639835356,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 31436,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 655783613,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 9341,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 679219059,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 13839,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 679343504,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 34365,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 691347156,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 23808,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 726082384,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 16700,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 727109010,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 17972,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 759799529,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7617,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 761150311,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7534,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 805155266,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 55067,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 806192576,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7985,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 835975784,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 17837,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 837911756,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 32993,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 862578138,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 14043,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 862584018,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 25367,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 872119017,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 111327,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 881804112,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8224,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 896296825,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 29211,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 899407931,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8200,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 904490600,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 15257,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 905016458,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8615,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 911256711,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 23542,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 926087200,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 11769,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 930217913,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7351,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 935450522,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7360,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 937970237,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 31506,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 942771284,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 35694,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 944414751,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 43145,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 944976593,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 12040,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 949523404,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7192,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 950564038,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 17289,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 951115072,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10804,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 952238700,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10086,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 953521037,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 37806,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 953683578,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 32686,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 954963562,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 13918,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 955620917,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 67269,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 956283541,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7578,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 956472076,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 11127,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 956657893,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 11754,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 959543974,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7969,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 960665821,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 17997,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 968197216,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 110528,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 969302809,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 61253,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 974186260,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 65361,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 995029641,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 85969,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 997890921,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 23495,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1000362065,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 42623,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1013480284,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 35386,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1015815983,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 25868,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1017550802,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 17700,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1025856648,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 44346,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1028492186,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 16101,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1031215137,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 18172,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1032419366,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8080,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1039587768,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8370,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1044010907,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7672,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1054793726,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 65136,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1056618941,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8704,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1061953414,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 214348,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1073224021,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 26611,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1073224795,
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 347092,
+    "releaseId": 479004178,
+    "commitSha": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "scopePath": "",
+    "valid": {
+      "stars": true,
+      "release": true,
+      "activity": true
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z",
+    "releaseObservedAt": "2027-01-02T06:37:05.257Z",
+    "activityObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1077819522,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 27178,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1078079172,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 82636,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1078319457,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 15590,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1079084637,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 31857,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1079356098,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 11557,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1079456184,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 62395,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1084853233,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 38775,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1097346685,
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 135203,
+    "releaseId": 506514390,
+    "commitSha": "a4c486206b5f17c7aab885bc314046352c62877a",
+    "scopePath": "",
+    "valid": {
+      "stars": true,
+      "release": true,
+      "activity": true
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z",
+    "releaseObservedAt": "2027-01-02T06:37:05.257Z",
+    "activityObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1100259232,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8154,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1100776768,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 51111,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1105657641,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10477,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1110443421,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 16378,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1110782890,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 16462,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1117639997,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 28622,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1119542383,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 11060,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1124295269,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 14804,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1126473386,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 29470,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1127110039,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 28919,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1130564872,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 96764,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1132431999,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 11261,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1133207146,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 28893,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1134426800,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 56272,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1134447175,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 9267,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1135212071,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 70637,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1136590548,
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 333273,
+    "releaseId": 401417947,
+    "commitSha": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
+    "scopePath": "",
+    "valid": {
+      "stars": true,
+      "release": true,
+      "activity": true
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z",
+    "releaseObservedAt": "2027-01-02T06:37:05.257Z",
+    "activityObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1136666433,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 86596,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1138946494,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10319,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1140843380,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 89388,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1141704318,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 54559,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1147094660,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 51183,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1147838400,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10937,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1151667698,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8003,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1155383451,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 12241,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1155576139,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 19759,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1155787322,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 15196,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1156137396,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7099,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1158722119,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 127943,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1162099055,
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 136372,
+    "releaseId": 486984139,
+    "commitSha": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
+    "scopePath": "",
+    "valid": {
+      "stars": true,
+      "release": true,
+      "activity": true
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z",
+    "releaseObservedAt": "2027-01-02T06:37:05.257Z",
+    "activityObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1164477708,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 45676,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1166102148,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 50551,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1168900408,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10199,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1170266927,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 29174,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1170291083,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8376,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1170821064,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 126290,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1171026502,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 32991,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1171833693,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 11563,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1177402105,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 118382,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1177608268,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 21614,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1179264259,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 146925,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1179363570,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7808,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1181567753,
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10366,
+    "releaseId": 478127423,
+    "commitSha": "192e0553727a4760e1be8f24b1b0f6ec7c077f4e",
+    "scopePath": "",
+    "valid": {
+      "stars": true,
+      "release": true,
+      "activity": true
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z",
+    "releaseObservedAt": "2027-01-02T06:37:05.257Z",
+    "activityObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1183325896,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 69989,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1186219527,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 16753,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1186742994,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8803,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1187630119,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 31545,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1188521544,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 11264,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1189384516,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8741,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1195360525,
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 92569,
+    "releaseId": null,
+    "commitSha": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+    "scopePath": "",
+    "valid": {
+      "stars": true,
+      "release": true,
+      "activity": true
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z",
+    "releaseObservedAt": "2027-01-02T06:37:05.257Z",
+    "activityObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1195828337,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 27579,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1196321162,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 36353,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1198124295,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 9232,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1201476594,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 92314,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1201730379,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 41767,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1201947430,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10975,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1202492868,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 9915,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1202599845,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 25037,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1203670949,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 17445,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1209268581,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7586,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1209966933,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 519805,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1210670063,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10003,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1211139949,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 116920,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1212503250,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 30916,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1212769188,
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 85132,
+    "releaseId": 506876074,
+    "commitSha": "d11bed3ec1e1da14d7c35999b493090a4f28f69a",
+    "scopePath": "",
+    "valid": {
+      "stars": true,
+      "release": true,
+      "activity": true
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z",
+    "releaseObservedAt": "2027-01-02T06:37:05.257Z",
+    "activityObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1215145625,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 33150,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1216173720,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 13390,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1218208502,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10137,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1219400421,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 16830,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1220000506,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7246,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1221429772,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8770,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1223170290,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 114366,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1226123343,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 41486,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1226971975,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10194,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1229284184,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 9441,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1232669890,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 20484,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1235403234,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 21980,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1241960226,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 62490,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1250835709,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10685,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1261571908,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10546,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1264396304,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8096,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1266797999,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 224022,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1271239690,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7403,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1271560627,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 25447,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1278883735,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 20028,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1284653133,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 27867,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1288325627,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 11926,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1289817225,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10691,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1293238217,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8662,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1302690078,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7306,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1305663861,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 30315,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1321408165,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 16190,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1326531152,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 12203,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1346499044,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 31483,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1349601607,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 7791,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1350978527,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 13247,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1356077516,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 20146,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1368596582,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 28857,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1374005005,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8082,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1375615157,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 9382,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1388867993,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 10636,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1389011744,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 35170,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1393935935,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 17430,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1401744296,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 6917,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1403115747,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 13486,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1406706284,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 9394,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1419708427,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8890,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1432859403,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 9508,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1438661890,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 23532,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1439372976,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 14814,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1459971684,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 19155,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1463802251,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 14404,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1466635339,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8849,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1473500322,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 15049,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
+  },
+  {
+    "repositoryId": 1485695793,
+    "scopePath": "",
+    "observedAt": "2027-01-02T06:37:05.257Z",
+    "stars": 8666,
+    "releaseId": null,
+    "commitSha": null,
+    "valid": {
+      "stars": true,
+      "release": false,
+      "activity": false
+    },
+    "starsObservedAt": "2027-01-02T06:37:05.257Z"
   }
 ]
